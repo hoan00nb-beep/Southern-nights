@@ -20,8 +20,8 @@ Other people's work in here is credited in `CREDITS.md`.
 
 | Folder | What |
 |---|---|
-| `game/` | `v124.html` is the live game (1.24). `held18.html` is the held build (big things, tested, not live). `v117.html` is the base every build starts from. `audio/` is the sound. |
-| `test/` | Every change to the game is a small Python script here, `patchNNN.py`, that edits the game file in place. `buildL13.sh` builds the live game, `buildH18.sh` the held one. Also the film helper `h.py` and the test scripts. |
+| `game/` | `v124.html` is the live game (1.24). `held18.html` is the held build (big things, tested, not live). Builds start from `v124.html`. `v117.html` is the older base the archived build scripts start from. `audio/` is the sound. |
+| `test/` | Every change to the game is a small Python script here, `patchNNN.py`, that edits the game file in place. `buildL14.sh` builds the live game, `buildH19.sh` the held one (1.24 plus the 17 held patches). Also the film helper `h.py` and the test scripts. `old/` is the archive: the 192 patches already inside 1.24 and the 94 older build scripts. `old/buildL13.sh` and `old/buildH18.sh` still rebuild both games from `v117.html`, and come out identical. |
 | `tests/` | `routine.sh` is the whole routine in one command. The full test run on its own: `run_all.sh` (live) and `run_held.sh` (held). `lines.txt` names the build script for each. `traces.json` is the recorded play that gets replayed. |
 | `bp/` | `b.sh` runs a build and checks that the code parses. |
 | `bm/` | Models packed for the game, one JSON each, made by the Blender scripts. |
@@ -56,13 +56,14 @@ name in `tests/lines.txt`.
 
 One piece at a time:
 
-    cd /home/claude/bp && B=buildL13.sh bash b.sh      # live game -> /home/claude/game/index.html ("scripts ok 1" means it parses)
+    cd /home/claude/bp && B=buildL14.sh bash b.sh      # live game -> /home/claude/game/index.html ("scripts ok 1" means it parses)
     cd /home/claude/tests && nohup bash run_all.sh > /tmp/suite_run.log 2>&1 &     # about twelve minutes, nine PASS lines
 
 - The test runs test whatever is at `game/index.html`. `run_all.sh` is for the live game, `run_held.sh` for the held
   build. The first line of the result says which file it was. Build the right one first, or use `routine.sh`.
 - The nine checks: the code parses, every place loads, every skip point, every ending, the saved stretches of story,
-  a fresh game played to the good ending, nobody sinks into furniture, the game stays sealed (`test/seal.py`: Noah's
+  a fresh game played to the good ending (once by a player who listens for the little man's name first, once by one who
+  loses his name and wins it back), nobody sinks into furniture, the game stays sealed (`test/seal.py`: Noah's
   rule 6, the running game may ask for nothing outside its own file and audio), and the phone and iPad check
   (`test/phone.py`: real finger taps and drags at four screen sizes, with a picture sheet at `/tmp/suite/phone_sheet.jpg`).
 - The phone and iPad check is Chrome set to a phone-sized touch screen. It is not a real iPhone's Safari.
@@ -70,8 +71,10 @@ One piece at a time:
 - Start the test run with that bare line. The run waits on any process whose command line contains `rt.py`,
   so a shell line that mentions it will stall it.
 - Only two CPU cores: don't render in Blender while tests run.
-- New work goes in a new `patchNNN.py`, added to the end of a new build script. Little changes go on the live line.
+- New work goes in a new `patchNNN.py`, added to the end of a new build script (`buildL15.sh` next, and its name in `tests/lines.txt`). A new live patch also goes into the next held build script, before the held patches. Little changes go on the live line.
   Big things (a new model, a new layout, a new minigame) go on the held line until Noah has looked.
+
+Every live version, and how to bring one back, is in `VERSIONS.md`.
 
 ## Safety check before every upload
 

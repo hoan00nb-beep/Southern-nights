@@ -1,4 +1,4 @@
 # The two lines of the game, for tests/routine.sh:  name, the build script in test/, and the test run in tests/.
 # When a new build script is made (a new patch on the end), change its name here.
-live buildL13.sh run_all.sh
-held buildH18.sh run_held.sh
+live buildL14.sh run_all.sh
+held buildH19.sh run_held.sh

@@ -10,6 +10,7 @@ python3 lob.py > $O/lob.log 2>&1
 (python3 replay.py 0 29 > $O/rp0.log 2>&1 & python3 replay.py 29 58 > $O/rp1.log 2>&1; wait)
 for b in "34 35 36" "37 38" "41"; do for i in $b; do (timeout 290 python3 rt.py $i 270 > $O/rt$i.log 2>&1 &); done; sleep 2; while pgrep -f "rt.py" > /dev/null; do sleep 3; done; done
 (timeout 500 python3 bot.py 1 11 '{"n":1300}' > $O/bot.log 2>&1 & timeout 400 python3 clip.py 0 22 40 > $O/clip0.log 2>&1; timeout 500 python3 clip.py 22 40 150 > $O/clip1.log 2>&1; wait)
+timeout 500 python3 bot.py 1 11 '{"n":1300,"deaf":1}' > $O/bot_deaf.log 2>&1
 (timeout 400 python3 phone.py 0 2 > $O/phone0.log 2>&1 & timeout 400 python3 phone.py 2 4 > $O/phone1.log 2>&1; wait); python3 phone.py sheet $O/phone_sheet.jpg > $O/sheet.log 2>&1
 timeout 400 python3 seal.py > $O/seal.log 2>&1
 python3 - <<'P'
@@ -32,7 +33,8 @@ ok=0;bd=[];pe=[]
 for f in glob.glob('/tmp/replay_*.json'):
     o=json.load(open(f));ok+=o['ok'];bd+=o['bad'];pe+=o['err']
 line('Saved stretches of story replay the same (%d of %d)'%(ok,ok+len(bd)),ok>0 and not bd and not pe,' ; '.join(bd+pe)[:400])
-b=open(O+'/bot.log').read();line('A fresh game can be played to the good ending','wins 1' in b,(re.findall(r'PROBLEMS.*',b) or [''])[0][:200])
+b=open(O+'/bot.log').read();b2=open(O+'/bot_deaf.log').read();pr=(re.findall(r'PROBLEMS.*',b) or [''])[0]
+line('A fresh game can be played to the good ending, by a player who listens for the name first and by one who loses his name and wins it back','wins 1' in b and 'wins 1' in b2 and 'overhear' not in pr,('' if pr in('','PROBLEMS {}') else 'the careful player: '+pr[:200])+('' if 'wins 1' in b2 else ' ; the player who loses his name did not win: '+(re.findall(r'PROBLEMS.*',b2) or [''])[0][:200]))
 c={}
 for f in glob.glob('/tmp/clip_*.json'):c.update(json.load(open(f)))
 deep=[k for k,v in c.items() if v['d']>.05 and 'rougarou' not in k]

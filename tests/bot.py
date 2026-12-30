@@ -34,8 +34,14 @@ const SKIP=/^(Leave|Go back up|Go out|Go downstairs|Go in|Try|Ring|Check the (cl
 const want=()=>S.ros===1&&S.sv>0&&S.ev>=7&&S.jn>0;const lost=()=>S.conf?'conf':S.ros===2?'ros2':S.pot===2&&!S.sv?'gave bottle away':S.rip&&!S.sv?'rip':'';
 const F=()=>'ros'+S.ros+' od'+S.od+' doc'+S.doc+' cutr'+S.cutr+' el'+S.el+' pk'+S.pk+' ev'+S.ev+' key'+S.key+' tr'+S.tr+' sct'+S.sct+' tl'+S.tl+' cab'+S.cab+' bk'+S.bk+' badge'+S.badge+' vq'+S.vq+' pot'+S.pot+' hp'+S.hp+' sv'+S.sv+' nameK'+S.nameK+' rump'+S.rump+' jn'+S.jn+' nm'+S.nm+' debt'+S.debt+' door'+S.door+' slept'+S.slept+' osq'+S.osq+' rz'+S.rz;
 const wins=[];const noReach={};
-for(let r=0;r<RUNS;r++){for(const k in bad)delete bad[k];deaths=0;last=[];CK=null;run2={money:OPT.money||400,cv:1,clue:{},q:{},door:rnd()<.5?4:0,cel:0,...(OPT.st||{})};if(run2.door===4)run2.cel=1;resume();await adv(1);await settle();const order=[];let f0=F(),idle=0,n=0;
+for(let r=0;r<RUNS;r++){for(const k in bad)delete bad[k];deaths=0;last=[];CK=null;run2={money:OPT.money||400,cv:1,clue:{},q:{},door:rnd()<.5?4:0,cel:0,...(OPT.st||{})};if(run2.door===4)run2.cel=1;resume();await adv(1);await settle();const order=[];let f0=F(),idle=0,n=0,ear=0;
  for(;n<(OPT.n||420)&&!want()&&!lost();n++){
+  /* the name game, played the way a careful player would: the little man only says his name in his sleep, so go and
+     stand by him and listen before anything can wake him. Guessing without having heard it has no right answer.
+     With {"deaf":1} the player skips this, loses his name to the little man and has to win it back, as the old test player did. */
+  if(!ear&&!OPT.deaf&&!S.nameK&&S.nm!==1&&!LM.hide&&!awake()&&mode==='play'){ear=1;if(await nav('sal')&&mode==='play'){let ok=0;for(const r of[1.2,1.5,1.8,.9])for(let k=0;k<16&&!ok;k++){const a=k/16*2*PI,x=LM.x+sin(a)*r,z=LM.z+cos(a)*r;if(free(x,z)){pl.x=x;pl.z=z;pl.yaw=atan2(LM.x-x,LM.z-z);ok=1}}
+   for(let t=0;ok&&t<20&&!S.nameK&&scn==='sal';t+=.5){await adv(.5);if(mode!=='play')await settle()}
+   if(S.nameK)order.push('sal:listen to the little man in his sleep');else note1('could not overhear the name',scn+' '+mode+' spot '+ok)}}
   if(n%60===59)console.log('   .. run '+r+' step '+n+' '+scn+' '+F()+' d'+deaths);
   /* something that killed you before may be safe once the story has moved on (the man upstairs, once you have your name back) */if(F()!==f0){f0=F();for(const k in bad)if(k[0]==='A')delete bad[k]}
   if(scn==='mor'){const q=MO.got;await D.mor.und();if(scn==='mor'){note1('mor stays',mode+' '+q);S.dead=0;go('und',0,1.5,PI);await adv(4)}continue}

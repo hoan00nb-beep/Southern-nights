@@ -1,0 +1,2 @@
+cd /home/claude/game && cp v117.html index.html && python3 /home/claude/test/old/patch165.py
+python3 /home/claude/test/old/patch166.py

@@ -3,7 +3,7 @@
 #   python3 phone.py A B [game.html]   -> runs screen sizes A..B-1, writes /tmp/phone_<n>.json and /tmp/phone/<n>_<stop>.png
 #   python3 phone.py sheet OUT.jpg     -> lays the pictures out on one sheet for Noah
 # It is Chrome set to a phone-sized touch screen, not a real iPhone's Safari. It checks layout and touch, not speed.
-import asyncio,sys,json,os,glob
+import asyncio,sys,json,os,glob,textwrap
 from playwright.async_api import async_playwright
 SIZES=[('iPhone, on its side',844,390),('iPhone, upright',390,844),('iPad, on its side',1180,820),('iPad, upright',820,1180)]
 STOPS=['Title','Opening','Walking','Left thumb','Menu','Talking','Card table']
@@ -132,7 +132,7 @@ def sheet(out):
         d.text((12,y+14),R['name'],fill=(239,230,210),font=font(22));d.text((12,y+46),'%d by %d'%(R['w'],R['h']),fill=(170,160,150),font=font(18))
         d.text((12,y+76),'all good' if not R['bad'] else '%d failed'%len(R['bad']),fill=(140,200,140) if not R['bad'] else (230,120,100),font=font(20))
         for q,t in enumerate((R['bad']+['look: '+x for x in R.get('notes',[])])[:6]):
-            for w in range(0,min(len(t),78),26):d.text((12,y+108+q*62+w//26*19),t[w:w+26],fill=(230,170,120),font=font(15))
+            for w,ln in enumerate(textwrap.wrap(t,27)[:3]):d.text((12,y+108+q*62+w*19),ln,fill=(230,170,120),font=font(15))
         for k in range(len(STOPS)):
             f='/tmp/phone/%d_%d.png'%(n,k)
             if not os.path.exists(f):d.text((L+k*CW+12,y+CH//2),'(not reached)',fill=(230,120,100),font=font(18));continue
