@@ -4,7 +4,7 @@ A first-person PS1-style horror western by Noah Brooks. It plays in a browser, o
 This repository holds the game and everything needed to keep building it: the build scripts, the tests,
 the model scripts and the blueprints.
 
-Uploaded 30 Dec 2026 from the build chat. Live version at upload: **1.24**.
+First uploaded 30 Dec 2026 from the build chat. Live version now: **1.25** (every version is in `VERSIONS.md`).
 
 This repository is public. Every upload is checked first: see `AI_RULES.md` and `tools/scan.py`.
 Other people's work in here is credited in `CREDITS.md`.
@@ -20,8 +20,8 @@ Other people's work in here is credited in `CREDITS.md`.
 
 | Folder | What |
 |---|---|
-| `game/` | `v124.html` is the live game (1.24). `held18.html` is the held build (big things, tested, not live). Builds start from `v124.html`. `v117.html` is the older base the archived build scripts start from. `audio/` is the sound. |
-| `test/` | Every change to the game is a small Python script here, `patchNNN.py`, that edits the game file in place. `buildL14.sh` builds the live game, `buildH19.sh` the held one (1.24 plus the 17 held patches). Also the film helper `h.py` and the test scripts. `old/` is the archive: the 192 patches already inside 1.24 and the 94 older build scripts. `old/buildL13.sh` and `old/buildH18.sh` still rebuild both games from `v117.html`, and come out identical. |
+| `game/` | `v125.html` is the live game (1.25). `held20.html` is the held build (big things, tested, not live). `v124.html` is the version before. `v117.html` is the older base the archived build scripts start from. `audio/` is the sound. |
+| `test/` | Every change to the game is a small Python script here, `patchNNN.py`, that edits the game file in place. `buildL15.sh` builds the live game (1.24 plus the three patches that make 1.25), `buildH20.sh` the held one (1.25 plus the 15 patches still held). Also the film helper `h.py` and the test scripts. `old/` is the archive: the 192 patches already inside 1.24 and the 94 older build scripts. `old/buildL13.sh` and `old/buildH18.sh` still rebuild both games from `v117.html`, and come out identical. |
 | `tests/` | `routine.sh` is the whole routine in one command. The full test run on its own: `run_all.sh` (live) and `run_held.sh` (held). `lines.txt` names the build script for each. `traces.json` is the recorded play that gets replayed. |
 | `bp/` | `b.sh` runs a build and checks that the code parses. |
 | `bm/` | Models packed for the game, one JSON each, made by the Blender scripts. |
@@ -56,7 +56,7 @@ name in `tests/lines.txt`.
 
 One piece at a time:
 
-    cd /home/claude/bp && B=buildL14.sh bash b.sh      # live game -> /home/claude/game/index.html ("scripts ok 1" means it parses)
+    cd /home/claude/bp && B=buildL15.sh bash b.sh      # live game -> /home/claude/game/index.html ("scripts ok 1" means it parses)
     cd /home/claude/tests && nohup bash run_all.sh > /tmp/suite_run.log 2>&1 &     # about twelve minutes, nine PASS lines
 
 - The test runs test whatever is at `game/index.html`. `run_all.sh` is for the live game, `run_held.sh` for the held
@@ -71,7 +71,7 @@ One piece at a time:
 - Start the test run with that bare line. The run waits on any process whose command line contains `rt.py`,
   so a shell line that mentions it will stall it.
 - Only two CPU cores: don't render in Blender while tests run.
-- New work goes in a new `patchNNN.py`, added to the end of a new build script (`buildL15.sh` next, and its name in `tests/lines.txt`). A new live patch also goes into the next held build script, before the held patches. Little changes go on the live line.
+- New work goes in a new `patchNNN.py`, added to the end of a new build script (`buildL16.sh` next, starting from `v125.html`, and its name in `tests/lines.txt`). A new live patch also goes into the next held build script, before the held patches. Little changes go on the live line.
   Big things (a new model, a new layout, a new minigame) go on the held line until Noah has looked.
 
 Every live version, and how to bring one back, is in `VERSIONS.md`.
