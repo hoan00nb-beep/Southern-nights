@@ -1,14 +1,19 @@
 #!/bin/bash
 # One run after any change. Says PASS or FAIL for each part of the game.
-cd /home/claude/test; O=/tmp/suite; rm -rf $O; mkdir -p $O; rm -f /tmp/skend_*.json /tmp/replay_*.json /tmp/clip_*.json
+cd /home/claude/test; O=/tmp/suite; rm -rf $O; mkdir -p $O; rm -f /tmp/skend_*.json /tmp/replay_*.json /tmp/clip_*.json /tmp/phone_*.json /tmp/seal.json; rm -rf /tmp/phone
+# say which game this is, and make the clipping check's copy from this very file (a stale copy once tested the wrong game)
+python3 /home/claude/tests/which.py live "$BUILD" > $O/tested.txt 2>&1
+python3 /home/claude/bp/mkst.py /home/claude/game/index.html $O > $O/mkst.log 2>&1; export AUDIT=$O/audit.html
 node parse.js > $O/parse.log 2>&1
 python3 lob.py > $O/lob.log 2>&1
 (python3 skend.py 0 21 > $O/sk0.log 2>&1 & python3 skend.py 21 43 > $O/sk1.log 2>&1; wait)
 (python3 replay.py 0 29 > $O/rp0.log 2>&1 & python3 replay.py 29 58 > $O/rp1.log 2>&1; wait)
 for b in "34 35 36" "37 38 39" "42"; do for i in $b; do (timeout 290 python3 rt.py $i 270 > $O/rt$i.log 2>&1 &); done; sleep 2; while pgrep -f "rt.py" > /dev/null; do sleep 3; done; done
 (timeout 500 python3 bot.py 1 11 '{"n":1300}' > $O/bot.log 2>&1 & timeout 400 python3 clip.py 0 22 40 > $O/clip0.log 2>&1; timeout 500 python3 clip.py 22 41 150 > $O/clip1.log 2>&1; wait)
+(timeout 400 python3 phone.py 0 2 > $O/phone0.log 2>&1 & timeout 400 python3 phone.py 2 4 > $O/phone1.log 2>&1; wait); python3 phone.py sheet $O/phone_sheet.jpg > $O/sheet.log 2>&1
+timeout 400 python3 seal.py > $O/seal.log 2>&1
 python3 - <<'P'
-import json,glob,re
+import json,glob,re,os
 O='/tmp/suite';R=[]
 def line(n,ok,d=''):R.append(('PASS' if ok else 'FAIL')+'  '+n+('  ('+d+')' if d else ''))
 line('Code parses','scripts ok 1' in open(O+'/parse.log').read())
@@ -31,6 +36,18 @@ b=open(O+'/bot.log').read();line('A fresh game can be played to the good ending'
 c={}
 for f in glob.glob('/tmp/clip_*.json'):c.update(json.load(open(f)))
 deep=[k for k,v in c.items() if v['d']>.05 and 'rougarou' not in k]
+# this check only counts if both halves finished, on a copy made from this very game
+if len(glob.glob('/tmp/clip_*.json'))!=2:deep=['the check did not finish']+deep
+if not os.path.exists(O+'/audit.html') or open(O+'/mkst.log').read().strip():deep=['its copy of the game could not be made: '+open(O+'/mkst.log').read()[-160:]]+deep
 line('Nobody sinks into furniture or walls (%d small touches)'%len(c),not deep,' ; '.join(deep)[:300])
-print('\n'.join(R));open(O+'/summary.txt','w').write('\n'.join(R)+'\n\nEndings:\n'+'\n'.join(ends))
+try:
+    s=json.load(open('/tmp/seal.json'))
+    line('The game stays sealed (asked for %d of its own files and nothing outside; the alarm caught %d of 4 planted calls)'%(len(s['own']),len(s['alarm_play'])),s['ok'],' ; '.join(s['read']+s['out']+s['bad']+([] if s['alarm'] else ['the alarm did not catch its planted calls']))[:400])
+except Exception as e:line('The game stays sealed',0,'the check did not finish: '+open(O+'/seal.log').read()[-200:])
+ph=[json.load(open(f)) for f in sorted(glob.glob('/tmp/phone_*.json'))]
+line('Phone and iPad: touch and layout at four screen sizes (%d checks)'%sum(len(r['ok'])+len(r['bad']) for r in ph),len(ph)==4 and not any(r['bad'] for r in ph),' ; '.join(r['name']+': '+x for r in ph for x in r['bad'])[:400] or ('' if len(ph)==4 else 'only %d of 4 sizes ran'%len(ph)))
+look=[r['name']+': '+x for r in ph for x in r.get('notes',[])]
+T=open(O+'/tested.txt').read().strip()
+out=T+'\n'+'\n'.join(R)+('\nTo look at (not failures): '+' ; '.join(look) if look else '')
+print(out);open(O+'/summary.txt','w').write(out+'\n\nEndings:\n'+'\n'.join(ends))
 P

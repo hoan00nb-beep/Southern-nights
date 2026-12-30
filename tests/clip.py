@@ -1,5 +1,6 @@
 # walks through every skip and every line of a scene, and lists any part of a person that is inside a wall, chair, table...
-import asyncio,sys,json,subprocess
+import asyncio,sys,json,subprocess,os
+AUDIT=os.environ.get('AUDIT','/home/claude/bp/audit.html')   # the test run points this at a copy made from the very game it is testing
 from playwright.async_api import async_playwright
 A,B,T=int(sys.argv[1]),int(sys.argv[2]),float(sys.argv[3])
 JS=r"""async([A,B,T])=>{window.HOLD=1;TST=1;let sd=5;Math.random=()=>{sd=(sd*16807)%2147483647;return sd/2147483647};
@@ -20,6 +21,6 @@ async def main():
   async with async_playwright() as p:
     b=await p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'])
     g=await (await b.new_context(viewport={'width':300,'height':200})).new_page();g.on('pageerror',lambda e:print('ERR',str(e)[:500]))
-    await g.goto('file:///home/claude/bp/audit.html',wait_until='domcontentloaded');await g.wait_for_timeout(1500)
+    await g.goto('file://'+AUDIT,wait_until='domcontentloaded');await g.wait_for_timeout(1500)
     o=await g.evaluate(JS,[A,B,T]);json.dump(o,open('/tmp/clip_%d.json'%A,'w'));await b.close()
 asyncio.run(main())

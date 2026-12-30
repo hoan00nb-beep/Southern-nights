@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Check before anything goes to GitHub (Noah's security rule 1).
 Usage: python3 scan.py <folder that is a git clone>   -> prints what it found; exit 1 if anything needs a look.
-Looks at every tracked file for: keys/tokens/passwords, private keys, emails, phone numbers,
+Looks at every tracked file, and every new file that is not ignored, for: keys/tokens/passwords, private keys, emails, phone numbers,
 home-folder paths with a user name in them, web addresses, and lines that download or install things."""
 import re,subprocess,sys,collections
 root=sys.argv[1]
-files=[f for f in subprocess.run(['git','-C',root,'ls-files','-z'],capture_output=True).stdout.decode().split('\0') if f]
+files=[f for f in subprocess.run(['git','-C',root,'ls-files','-z','--cached','--others','--exclude-standard'],capture_output=True).stdout.decode().split('\0') if f]
 B64=set(b'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=_-')
 def blob(d,a,b):
     w=d[max(0,a-48):a]+d[b:b+48]

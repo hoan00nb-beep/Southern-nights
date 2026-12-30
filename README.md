@@ -22,7 +22,7 @@ Other people's work in here is credited in `CREDITS.md`.
 |---|---|
 | `game/` | `v124.html` is the live game (1.24). `held18.html` is the held build (big things, tested, not live). `v117.html` is the base every build starts from. `audio/` is the sound. |
 | `test/` | Every change to the game is a small Python script here, `patchNNN.py`, that edits the game file in place. `buildL13.sh` builds the live game, `buildH18.sh` the held one. Also the film helper `h.py` and the test scripts. |
-| `tests/` | The full test run: `run_all.sh` (live) and `run_held.sh` (held). `traces.json` is the recorded play that gets replayed. |
+| `tests/` | `routine.sh` is the whole routine in one command. The full test run on its own: `run_all.sh` (live) and `run_held.sh` (held). `lines.txt` names the build script for each. `traces.json` is the recorded play that gets replayed. |
 | `bp/` | `b.sh` runs a build and checks that the code parses. |
 | `bm/` | Models packed for the game, one JSON each, made by the Blender scripts. |
 | `blend/` | Blender scripts: the kit, the cast, the heads, the gator. `local.py` runs one without a desktop. |
@@ -45,9 +45,27 @@ PC paths in the Blender scripts read `C:\Users\YOU\...`. Put the real Windows us
 
 ## Building and testing
 
-    cd /home/claude/bp && B=buildL13.sh bash b.sh      # live game -> /home/claude/game/index.html ("scripts ok 1" means it parses)
-    cd /home/claude/tests && nohup bash run_all.sh > /tmp/suite_run.log 2>&1 &     # about ten minutes, seven PASS lines
+The whole routine, in one command (after every change, and before every upload):
 
+    cd /home/claude/tests && nohup bash routine.sh > /tmp/routine.log 2>&1 &     # about half an hour; the answer is /tmp/routine/report.txt
+
+It builds the live game from its patch scripts, runs the full tests on that very file, does the same for the held build,
+runs the safety check, and puts the live game back. The report names each game it tested (version, build script,
+fingerprint) and ends with ALL PASS or SOMETHING FAILED. It uploads nothing. When a new build script is made, put its
+name in `tests/lines.txt`.
+
+One piece at a time:
+
+    cd /home/claude/bp && B=buildL13.sh bash b.sh      # live game -> /home/claude/game/index.html ("scripts ok 1" means it parses)
+    cd /home/claude/tests && nohup bash run_all.sh > /tmp/suite_run.log 2>&1 &     # about twelve minutes, nine PASS lines
+
+- The test runs test whatever is at `game/index.html`. `run_all.sh` is for the live game, `run_held.sh` for the held
+  build. The first line of the result says which file it was. Build the right one first, or use `routine.sh`.
+- The nine checks: the code parses, every place loads, every skip point, every ending, the saved stretches of story,
+  a fresh game played to the good ending, nobody sinks into furniture, the game stays sealed (`test/seal.py`: Noah's
+  rule 6, the running game may ask for nothing outside its own file and audio), and the phone and iPad check
+  (`test/phone.py`: real finger taps and drags at four screen sizes, with a picture sheet at `/tmp/suite/phone_sheet.jpg`).
+- The phone and iPad check is Chrome set to a phone-sized touch screen. It is not a real iPhone's Safari.
 - A build overwrites `game/index.html`. Never build while a test run is going.
 - Start the test run with that bare line. The run waits on any process whose command line contains `rt.py`,
   so a shell line that mentions it will stall it.
@@ -59,7 +77,8 @@ PC paths in the Blender scripts read `C:\Users\YOU\...`. Put the real Windows us
 
     python3 tools/scan.py .
 
-It lists keys, passwords, emails, phone numbers, PC folder names, web addresses and install lines in every tracked file.
+It lists keys, passwords, emails, phone numbers, PC folder names, web addresses and install lines in every tracked file,
+and in every new file that is not ignored. It takes about four minutes. `tests/routine.sh` runs it too.
 Fix or leave out what it flags, and tell Noah what it found, before anything is pushed. The rules are in `AI_RULES.md`.
 The Blender file is compressed, so it is opened and checked on its own.
 
