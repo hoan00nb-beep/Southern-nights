@@ -1,0 +1,8 @@
+LOG Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED
+LOG [.WebGL-0x2ac40036b600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x2ac40036b600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x2ac40036b600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x2ac40036b600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1, 0, None, [0.47, 0.45, 0.41], None]
+Dead. You said his name too soon.
+Dead. You ran for the road. He was already there.

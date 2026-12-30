@@ -1,0 +1,6 @@
+0.1 cap The undertaker's is right across from the doctor.
+5.4 ???: Did you find him? [Not yet/I'm done here/Say his name/You got anything for sale?]
+7.1 ???: People leave things behind.
+8.0 : The lantern off his table. It smells like the swamp. [Buy it for $50/Never mind]
+8.9 ???: She hung it on her dock every night. She won't be needing it.
+end play room lmp1 $150 t6

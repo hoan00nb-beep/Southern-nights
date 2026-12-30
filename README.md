@@ -1,0 +1,73 @@
+# Mercy (was Southern Nights)
+
+A first-person PS1-style horror western by Noah Brooks. It plays in a browser, on a phone or a laptop.
+This repository holds the game and everything needed to keep building it: the build scripts, the tests,
+the model scripts and the blueprints.
+
+Uploaded 30 Dec 2026 from the build chat. Live version at upload: **1.24**.
+
+This repository is public. Every upload is checked first: see `AI_RULES.md` and `tools/scan.py`.
+Other people's work in here is credited in `CREDITS.md`.
+
+## Read these first
+
+1. **The board**: the doc `BOARD` in the claude.ai Project "Mercy PS1". Noah's standing rules, what is decided,
+   who is working on what, and what is waiting on him. Every chat reads it first and updates it.
+2. The work log (Noah's words, quoted and timed) is kept out of this repository. The build chat has it.
+3. `refs/held/minigames_plan.md`, `refs/held/town_rebuild_plan.md`, `refs/blue/*.md`: plans and blueprints.
+
+## What is where
+
+| Folder | What |
+|---|---|
+| `game/` | `v124.html` is the live game (1.24). `held18.html` is the held build (big things, tested, not live). `v117.html` is the base every build starts from. `audio/` is the sound. |
+| `test/` | Every change to the game is a small Python script here, `patchNNN.py`, that edits the game file in place. `buildL13.sh` builds the live game, `buildH18.sh` the held one. Also the film helper `h.py` and the test scripts. |
+| `tests/` | The full test run: `run_all.sh` (live) and `run_held.sh` (held). `traces.json` is the recorded play that gets replayed. |
+| `bp/` | `b.sh` runs a build and checks that the code parses. |
+| `bm/` | Models packed for the game, one JSON each, made by the Blender scripts. |
+| `blend/` | Blender scripts: the kit, the cast, the heads, the gator. `local.py` runs one without a desktop. |
+| `blendfile/` | `judge.blend`: every model built so far, and the kit as text blocks. This is the public copy: Ultra's original "Rosie (Mermaid)" is taken out (our reduced siren stays, credited) and PC folder names are cleared. |
+| `refs/` | Blueprints (`blue/`), sheets of held work (`held/`), the thirty head options (`heads/`), and the reference-model credits (`CREDITS.txt`). |
+| `tools/` | `scan.py`: the safety check that runs before every upload. |
+| `up/logo/mercy/` | The title art the rename patch needs. |
+| `extra/` | Layout sketches and room drawings. |
+
+## Setting up in a fresh workspace
+
+The scripts expect everything under `/home/claude`. From the clone:
+
+    bash setup.sh
+
+That links the folders into `/home/claude` and puts the live game at `/home/claude/game/index.html`.
+It needs Python 3 with Playwright and Pillow, Node, and Google Chrome at `/usr/bin/google-chrome`.
+For models: `pip install bpy`.
+PC paths in the Blender scripts read `C:\Users\YOU\...`. Put the real Windows user name back before running them on Noah's PC.
+
+## Building and testing
+
+    cd /home/claude/bp && B=buildL13.sh bash b.sh      # live game -> /home/claude/game/index.html ("scripts ok 1" means it parses)
+    cd /home/claude/tests && nohup bash run_all.sh > /tmp/suite_run.log 2>&1 &     # about ten minutes, seven PASS lines
+
+- A build overwrites `game/index.html`. Never build while a test run is going.
+- Start the test run with that bare line. The run waits on any process whose command line contains `rt.py`,
+  so a shell line that mentions it will stall it.
+- Only two CPU cores: don't render in Blender while tests run.
+- New work goes in a new `patchNNN.py`, added to the end of a new build script. Little changes go on the live line.
+  Big things (a new model, a new layout, a new minigame) go on the held line until Noah has looked.
+
+## Safety check before every upload
+
+    python3 tools/scan.py .
+
+It lists keys, passwords, emails, phone numbers, PC folder names, web addresses and install lines in every tracked file.
+Fix or leave out what it flags, and tell Noah what it found, before anything is pushed. The rules are in `AI_RULES.md`.
+The Blender file is compressed, so it is opened and checked on its own.
+
+## Not in this repository
+
+- Other people's models that Noah sent as reference. They are measured from only and never go in the game.
+  The one exception is the siren, Version B, adapted from "Rosie (Mermaid)" by Ultra (CC BY). Our reduced version is here,
+  credited in `CREDITS.md`. Ultra's original is not. If she goes live the game's Credits page must say so too.
+- The work log, and anything the safety check flags.
+- Films, sound sources, mock-ups and older versions of the game. The build chat's workspace has them.
+- The dialogue list. It is a live doc Noah edits: (private link, on the board)

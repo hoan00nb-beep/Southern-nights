@@ -1,0 +1,183 @@
+===== 1
+C   Little man: Who said you could wake me up?
+C   Little man: I turn straw into gold for folks. All I ever ask for is one little thing back.
+C   Little man: Want to play? Guess my name. You get three.  -> I'll guess
+C !!no undefined Sheepshanks|Wicket Barley|Bandy Legs
+C   Little man: Go on, then.  -> Sheepshanks
+C   Little man: That's not my name.
+C !!no undefined Jasper Twill|Ezekiel Moss|Corky Threadgill
+C   Little man: Two left.  -> Jasper Twill
+C   Little man: No. That's not it either.
+C !!no undefined Pim Buckram|Old Nick|Hobb Nettle
+C   Little man: Last one. Think hard.  -> Pim Buckram
+C   Little man: No.
+C   Little man: Then I'll have yours.
+C   Little man: Oh, that's a good one. It fits me just right.
+C   Tully Crane: Who are you?
+C play sal nm 1 hide 1 My name's... What's my name? | Where did that little man go?
+C   Tully Crane: Who are you?
+C   (me): It was right there on the tip of my tongue.
+C   Nobody: Who are you?
+C   Doctor Abrams: Who are you?
+C Little boot tracks. They go south.
+C out He came this way.
+C There's a fire on the far side of that water.
+C 26.1 Is somebody singing?
+C 26.0 Is somebody singing?
+C 26.0 Is somebody singing?
+C 25.8 Is somebody singing?
+C 25.6 Is somebody singing?
+C 25.3 Is somebody singing?
+C 24.9 Is somebody singing?
+C 24.5 Is somebody singing?
+C 24.0 Is somebody singing?
+C 23.4 Is somebody singing?
+C 22.9 Is somebody singing?
+C 22.3 Is somebody singing?
+C 21.8 Is somebody singing?
+C 21.2 Is somebody singing?
+C 20.6 Is somebody singing?
+C 20.1 Is somebody singing?
+C 19.6 Is somebody singing?
+C 19.2 Is somebody singing?
+C 18.7 Is somebody singing?
+C 18.3 Is somebody singing?
+C 17.9 Is somebody singing?
+C 17.6 Is somebody singing?
+C 17.2 Is somebody singing?
+C 16.8 "...got me a brand new name today..."
+C 16.5 "...got me a brand new name today..."
+C 16.1 "...got me a brand new name today..."
+C 15.6 "...got me a brand new name today..."
+C 15.3 "...got me a brand new name today..."
+C 14.9 "...got me a brand new name today..."
+C 14.4 "...got me a brand new name today..."
+C 13.9 "...got me a brand new name today..."
+C 13.4 "...tried it on and it fits that way..."
+C 12.9 "...tried it on and it fits that way..."
+C 12.4 "...tried it on and it fits that way..."
+C 11.9 "...tried it on and it fits that way..."
+C 11.3 "...tried it on and it fits that way..."
+C 10.7 "...tried it on and it fits that way..."
+C 10.2 "...tried it on and it fits that way..."
+C 9.6 "...tried it on and it fits that way..."
+C 9.0 "...tried it on and it fits that way..."
+C 8.4 "...they can guess till kingdom come..."
+C 7.8 "...they can guess till kingdom come..."
+C 7.2 "...they can guess till kingdom come..."
+C 6.6 "...they can guess till kingdom come..."
+C 6.0 "...they can guess till kingdom come..."
+C 5.4 "...they can guess till kingdom come..."
+C 4.8 "...they can guess till kingdom come..."
+C 4.1 "...they can guess till kingdom come..."
+C 3.5 "...Hezekiah Nettlebone. That's the one..."
+C hn 1 Say his name 3.4761431772048237
+C   (me): "Hezekiah Nettlebone."
+C   Little man: You heard that? How much of that did you hear?  -> All of it
+C   Little man: No. No, no, no. Don't say it again. Please don't say it.
+C   Little man: Well, since you know my name, I've got no use for yours. Here.
+C   (me): There it is. I remember.
+C   Little man: But here's a name you don't wanna know.
+C   Little man: Malachi Stroud.
+C play nm 2 rump 2 Who's Malachi Stroud?
+C   Nobody: I remember.
+C   Nobody: What did you do? I gave that name away on purpose.
+C   Nobody: I had your job once. He couldn't find me as long as I was nobody. Now he can.
+C   Nobody: So you owe me. There's a man in a cabin past the gate. He's hurt already.
+C   Nobody: I don't need him anymore. Go finish him.
+C play debt 1 hz 2 hole 0 South, past the gate. A cabin out in the trees.
+sheets 10
+===== 3
+C   The judge: I'll send for you.  -> Ask who Malachi Stroud is
+C   (me): "Who's Malachi Stroud?"
+C   The judge: Who told you that?
+C over Dead. You said his name too soon.
+sheets 3
+===== 4
+C   Mr. Sly: Go on, now.  -> Who's Malachi Stroud?
+C   Mr. Sly: Get out.
+C play sal 0 He knew that name.
+C   Mr. Sly: Back so soon?  -> Who's Malachi Stroud?
+C   Mr. Sly: Get out.
+C play sal 0 He knew that name.
+C   Mr. Sly: Back so soon?  -> Who's Malachi Stroud?
+C   Mr. Sly: Get out.
+C play sal 0 He knew that name.
+C   Mr. Sly: Go on, ask me something.  -> Just looking
+C play
+sheets 3
+===== 2
+C Go in The judge would know my name. Wouldn't he?
+C   The judge: Who are you?
+C   The judge: You gave it to the little fella in the hat.
+C   The judge: Then there's nobody to miss.
+C over Game over Nobody. He laughed the whole time. 0 of 17 ways this can go, found so far
+C room play 1 1
+sheets 3
+===== A
+C goal I could watch that gate from the graveyard.
+C gate town 
+C   (me): Nobody hasn't come out yet. I ought to hide somewhere I can see this gate.
+C near Hide and watch the gate
+C cap Out the gate. I can follow him if I keep back. tl 1 play goal He went south, out the gate.
+C out play true 12.786999999999987
+C done 1 He went inside.
+C near Go in
+C   Nobody: Just a little more. You have to stay with me.
+C   Nobody: What are you doing here?  -> What are you doing?
+C   Nobody: He's sick. He's just sick. I bring him water, that's all.
+C   Nobody: You followed me.
+C   Nobody: You tell anybody about this, and I won't need his face anymore.
+C   Nobody: I'll need yours.
+C cap Who is that on the cot? tl 2 cab 0
+C near null What's all that string for?
+C nobody back true -7.45 -1.6 stand
+C   Nobody: You didn't tell anybody, did you?  -> No
+sheets 6
+===== B
+C cut
+C   Nobody: You followed me.
+C over Gone. Something in Mercy is wearing your face. Follow him again
+C out play true 13.677999999999981 0
+sheets 4
+===== N
+C hid 1 Nobody's not in his spot.
+C Look where he was standing
+C Go in There's a light on out there.
+C   Nobody: You again.
+C   Nobody: I told you what I'd do.
+C   Nobody: What's that in your pocket?
+C   Nobody: Is that what I think it is?
+C   Man in the cabin: Mmmh! Mmmmmh!
+C   Nobody: No. Get back. Sit down.
+C   Nobody: Don't look at him. Look at me. Please.
+C   (me): You can't make out a word he's saying. They both want it.  -> Give it to Nobody
+C   Nobody: Does it wear off?  -> No. It's permanent
+C   Nobody: I never had one that was mine.
+C   Nobody: It doesn't come off.
+C   Nobody: It didn't do anything for my hands.
+C   Nobody: Get off him!
+C   Nobody: I'm sorry. I won't need to come here anymore.
+C   Nobody: I left my name with that little fella at the bar. I'd like to have it back now.
+C play cab sv 1 pot 2 rip 0 nc 0
+C null
+C nob 0 -7.45 -1.6
+sheets 6
+===== J
+C hid 1 Nobody's not in his spot.
+C Look where he was standing
+C Go in There's a light on out there.
+C   Nobody: You again.
+C   Nobody: I told you what I'd do.
+C   Nobody: What's that in your pocket?
+C   Nobody: Is that what I think it is?
+C   Man in the cabin: Mmmh! Mmmmmh!
+C   Nobody: No. Get back. Sit down.
+C   Nobody: Don't look at him. Look at me. Please.
+C   (me): You can't make out a word he's saying. They both want it.  -> Give it to the bandaged man
+C   Nobody: What did you do?
+C   Man in the cabin: No good deed goes unpunished, my friend.
+C play out sv 0 pot 2 rip 1 nc 0
+C null
+C nob 0 -7.45 -1.6
+sheets 7

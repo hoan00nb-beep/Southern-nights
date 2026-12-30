@@ -1,0 +1,23 @@
+C --- {}
+C   Little man: You want a name? I've got a better one than mine.
+C   Little man: But the one name you don't want to know is the judge's. You know what he does to people who know it?
+C   Little man: Malachi Stroud.
+C   Nobody: I remember.
+C   Nobody: What did you do? I gave that name away on purpose.
+C   Nobody: I had your job once. He couldn't find me as long as I was nobody. Now he can.
+C   Nobody: So you owe me. There's a man in a cabin past the gate. He's hurt already.
+C   Nobody: I don't need him anymore. Go finish him.
+C play debt 1 goal South, past the gate, he said. A cabin out in the trees.
+C --- {"rip":2,"cab":1,"board":1,"pot":2}
+C   Little man: You want a name? I've got a better one than mine.
+C   Little man: But the one name you don't want to know is the judge's. You know what he does to people who know it?
+C   Little man: Malachi Stroud.
+C   Nobody: I remember.
+C   Nobody: What did you do? I gave that name away on purpose.
+C   Nobody: And you let him walk right out of that cabin. So you know what I am.
+C   (me): Stitches. All the way around.
+C   Nobody: You went and talked to him.
+C   The visage: That one was wearing out anyway.
+C   The visage: I like yours.
+C   The visage: You better run.
+C play debt 0 goal 

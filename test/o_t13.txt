@@ -1,0 +1,12 @@
+LOG Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED
+LOG [.WebGL-0x1b7c0036f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x1b7c0036f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x1b7c0036f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x1b7c0036f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+met [1,"play"]
+[3,1,["Open the door","Stay in bed"]]
+Taken. You opened the door.
+["my","play",1,0]
+["my","play",1,0]
+Look at the pennies
+Tell him

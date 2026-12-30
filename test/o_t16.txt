@@ -1,0 +1,15 @@
+LOG Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED
+LOG [.WebGL-0x338c0036fc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x338c0036fc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x338c0036fc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x338c0036fc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+"...round and round it goes. In goes the straw..." 0
+"...she said anything. They always say anything..." 0
+"...nobody knows it. Nobody ever knows it..." 0
+"...Hezekiah Nettlebone. That's what they call me..." 1
+He's murmuring something. 1
+["Hezekiah Nettlebone (you heard it)","Pim Buckram","Ezekiel Moss","Corky Threadgill"]
+debt 1
+["play",2,1,0]
+Nobody. He took your name.
+Swallowed. You said his name too soon.

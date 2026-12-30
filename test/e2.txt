@@ -1,0 +1,357 @@
+1510 
+  == ending: § p: «That's everybody.» «I wanted to thank you for your service.» «You never once asked me what the names were for.»
+1511 
+  == O: «What happens now?» «There's only one left in the ledger.»
+1516  «I had it dug the day you rode in.»
+1529  «t done */if(S.jh>0){const h=lerp(-.55,.62,min(1,S.jh)),X=HX-.12,Z=HZ0+.05,w=calm?0:.03*sin(tm*23),K=[.085,.068,.075];limbD([X,-.5+h*.3,Z],[X+w,h,Z],.075,K,»
+1530 
+  == quitting: § p: § «Oscar Laboux»
+1531  «You quit?» «Quit what?» «Quit breathing?»
+1537  «Oscar Laboux.» «And to what do I owe the pleasure?»
+1538  «I'm not Oscar.»
+1540  «It was nice and quiet in there.» «I'm the rougarou.»
+1545  § n: «Going somewhere?»
+1546  «What is this?»
+1550  § n: «A funeral.»
+1559  «Quick! His name!» «I don't know it»
+1560  if(!kn) «Then it won't hold him.»
+1562  if(kn===2) § «Him. That's who it was.»
+1568  «That's the only thing that'll hold him. A grave with his own name on it.»
+1574  § «Something tells me to check the bathroom curtain.» CAP
+1576 
+  == curtain:
+  == p: § «Huh. Must have been my imagination.» CAP
+1584  § «Something is out in the hall. It's counting.» «Open the door» «Stay in bed» if(k===0) else
+1593 
+  == stayed: CAP «Something was at my door last night.»
+1595  § rider: «You came. Shut the door.»
+1596  § rider: «I'm looking for a man. His name is Oscar Laboux.» § rider: «He's suspected of being a rougarou.»
+  == o: «What's a rougarou?» «What did he do?» «What do you want from me?»
+1597  § rider: «You have a question.» if(/rougarou/.test(k)) § rider: «A man, most days. Some nights he's something with a mouth on it. It wears a friendly face, and it eats whoever lets it in.» § rider: «Can you imagine.» else if(/do\?/.test(k)) § rider: «Nothing anybody can prove. That's what you're for.» else
+1598  § rider: «He works at the barber shop. Get a haircut. Ask him questions. Listen to how he answers.» § rider: «Then come back up here and tell me what he is.» CAP «Time for a haircut.»
+1599  «s himself again, Nobody»
+1601 
+  == report: if(S.nm===1) § § rider: «Who told you that?» «Ask who » «Say his name» «You got anything for sale?»
+1603  if(!S.hc) § rider: «You still have all that hair.»
+1604 
+  == O: «All right» «I'm done here» § rider: «I'll send for you.»
+1605  if(!S.ros) § rider: «You had a good long talk. I could hear you from here.» «Short haircut.» § rider: «Well? What is he?» «He's just a man» «He's the rougarou» «I need more time»
+1606  if(i===2) § rider: «Take it. I don't sleep.» else § rider: «Did you see it?» § rider: «Then you're guessing. I've got no use for a guess.» § rider: «Go and look at him in the dark. Then come say it to me.»
+1608  § rider: «You've got dirt on your knees.» § «If I say it out loud, it comes for me.» § rider: «You saw it. So say it. What is he?» «He's just a man» «He's dead» «He's the rougarou» «I need more time» if(i===2) § rider: «Take it. I don't sleep.»
+1611  if(saved) § rider: «Is he.» § rider: «I can smell the blood from here. There was something in that man, and you let it out on the ground.» § rider: «...» § rider: «Just a man, then. I've got no use for one of those.» § rider: «You did the job. I pay for a job.»
+1612  else § rider: «I know. I heard it stop.» § rider: «I wanted him walking.» § rider: «The next one, you bring me whole.»
+1613  § rider: «There'll be another one. There's always another one.» CAP «There's a light on down the street now.»
+1616 
+  == shop: § p: «People leave things behind.»
+1617  § «Buy it for $» «Never mind» if(S.money<KEYP) § p: «You're short.» § p:
+1618  if(S.bk&&!S.badge) «A sheriff's badge. It's still got some of the coat stuck in the pin.» «He came a long way to meet me.» if(!S.key) «A brass key, with the number filed off.» «He stopped paying. Then he stopped coming out.»
+1619  if(S.badge&&!S.bg) CAP «Mr. Sly isn't going to like seeing this badge.»
+1635  «Who gave you that key?» «I found it» «The judge sold it to me» «The sheriff did» «He would.»
+1636  «So you work for him.» «I took his money» «No, sir» «Well. At least you said it.»
+1637  «What did you do before you rode in here?» «I sold Bibles» «A little of everything» «I cheat at cards» «I know. I watched you do it.»
+1639  «It got quiet at night. You know who it was, don't you?» «It was Oscar» «I know, and I can't tell you» «Good. I'd have thrown you out if you had.»
+1640  «I was supposed to ride out with Sheriff Dunn, to meet that man.» «He went by himself. His horse came back without him.» «Then that man came walking into town all alone.» «I told the sheriff I was sick.» «You did the right thing» «You were scared» «You could still go» «Yeah. I was.» «I tell myself that every morning.»
+1641  «s a man at the bar who isn»
+1642 
+  == favor: if(S.conf||S.sv) «I saw what happened to that fella down at the gate. I've got a good view of it from here.» «That fella at the bar looks different. Better.»
+1643  if(S.cab) «You've been out there. What'd you find?» Nothing «A man with no face» «I never went» if(i!==1) «You're a bad liar for a card cheat. Get out.» «He can tell when I'm lying.»
+1644  «Then what's that sitting down at the bar?» «A visage. It's wearing his face» «So that's what the walking's for. He's keeping him alive.» «I sat up here and watched him go, night after night, and I never said a word to anybody.»
+1645  if(S.sct) «The graveyard, right by the gate. Hide in there and wait for him.»
+1646  «I can see the south gate from up here, between the boards.» «That fella at the bar who calls himself Nobody, he walks out through it every few nights. He comes back before sunup, muddy to the knees.» «Somebody ought to follow him. I can't make myself do it.»
+1647  if(await q('You could hide in the graveyard, right by the gate, and wait for him to come out.',['I\'ll do it','Not right now'])===0) «Stay back from him. Don't let him know you're there.»
+1648  «t got a gun. He»
+1650 
+  == depTalk: if(S.nm===1) whoAre «Deputy Hale» §
+1651  if(S.ev===6&&S.badge) «Stay out of that cellar.»
+1652  if(S.bk&&!S.badge) «Has he still got it up there?» «I haven't asked him yet» «He'll sell it to you. He'll sell anything.»
+1653  if(S.badge) pick «You still got it on you?» «I'm thinking about going out there. I'm still thinking about it.» «I moved the bed back. That's a start.»
+1654  if(!S.tr) «Don't take another step.» else «You came back.» «All right. Tell it straight this time.»
+1656  if(!S.clue.letter) «That preacher asked for Oscar Laboux by name. In a letter. A week before he ever got to town.» «Something's out there at night, counting. I'm not saying another word till it quits.» CAP «He's starting to talk to me.»
+1657  if(S.tr===5) «Don't do that. Don't tell me what I want to hear.» else «And you just come out and say it. What'll you say about me?» «That's a lie. Get out.» if(run!==me) «He can tell when I'm lying.»
+1660  «Sheriff Dunn had a badge on him. It never came back with the horse.» «That man upstairs has it. I saw it in his hand.» «He sells things. Go buy it off him.»
+1661  «The sheriff ran a medicine man out of town with that badge. Fella would've known all about your visage.» «I never did believe he left.» CAP «The judge has the sheriff's badge.»
+1668  CAP «Out the gate. I can follow him if I keep back.»
+1673  if(k>.12&&!q.c) CAP «Too close.»
+1675  if(d<30) CAP «He went inside.»
+1677 
+  == turned: § n: «You followed me.»
+1683  if(!two) § n: «Just a little more. You have to stay with me.» else
+1686  if(!two) § n: «What are you doing here?» «What are you doing?» «I saw the light» § n: «He's sick. He's just sick. I bring him water, that's all.» § n: «You followed me.»
+1687  «t scared anymore */A.drone(.3,.8);A.t(1180,3,.04,» «t need his face anymore.» § n: «I'll need yours.»
+1688  CAP «Who is that on the cot?»
+1690  § n: «You again.» § n: «I told you what I'd do.» § n: «What's that in your pocket?» § n: «Is that what I think it is?»
+1694  § «Man in the cabin» «Mmmh! Mmmmmh!» § n: «No. Get back. Sit down.» § n: «Don't look at him. Look at me. Please.»
+1695  § «You can't make out a word he's saying. They both want it.» «Give it to Nobody» «Give it to the bandaged man»
+1718  if(run!==me) CAP «Looks like the doctor's busy.»
+1723  § «Somebody's at the door.» «Answer it» «Stay in bed»
+1728  § p: «You've been meddling.» § p: «Poking around. Looking in windows. Asking after folks who've got nothing to do with you.» § p: «I'm keeping my eyes on you.»
+1731  CAP «He dropped something.»
+1732 
+  == pickLabel:
+  == c: § «"Abrams. One spoonful. No more than that."» § «That's off the jar I brought the doctor.» § «No.» § «The doctor works for Mr. Sly.»
+1734 
+  == showLabel: § p: if(await q('What can I do for you?',['Show him the label','Never mind'])!==0) «Any time. The door's always open.»
+1735  «Now where did you find that?» «It fell out of Mr. Sly's pocket» «Well. That's a coincidence, I'm sure. I've never met the man.» «In a town this small, you two have never met?» «Quite unbelievable, isn't it?» «I don't believe you» «I guess so» if(k===1) «You get some rest, now.»
+1736  «s done talking to me.»
+1738 
+  == tellHale: if(await q('What is it? You look like you saw something.',['The doctor works for Mr. Sly','It\'s nothing'])!==0) «Doc Abrams? He sat up two nights with me when I had the fever.» «Show him the label» «Oh, Lord.» «Listen to me. That's too dangerous. You leave Mr. Sly alone, you hear? Don't you go down there.» «Tell me you won't.» «I can't do that» if(k===1) «Then I can't help you. I'm sorry. I can't.» § «He keeps looking at his gun belt.»
+1749  «You don't know what's good for you.» «Why are you even here?»
+1751  «What's the judge want with you?»
+1752  «Well.»
+  == co: «He'll have to do without his little errand boy.»
+1756  § «Deputy Hale» «FREEZE!»
+1771 
+  == C:
+  == B: if(t>.55&&!sw) § «It's Doctor Abrams.»
+1773 
+  == C0:
+  == C:
+  == C: § «Deputy Hale» «Did I get him?» «You got him» «I was scared the whole way down those stairs.» «I stayed home the last time. I couldn't do it twice.» «Thank you. I never had any courage till you came along.»
+1774 
+  == a1: if(run!==me) CAP «It was the same man.»
+1797 
+  == catTalk:
+  == h:
+  == P: pick «Meow.» «Meow.» «Mrow?» «Mrrp.» «Meeeow.» «Mrow?» «Meeeow.» «Mrrp.» «Meeeow.» § Cat if(c.w) else
+1801  § Cat «Meow.» if(run!==me) «Hello?»
+1802 
+  == takeElx:
+  == c: if(hypot(c.x-2.35,c.z+1.6)<.3) § «"Abrams. One spoonful. No more than that."»
+1807 
+  == gloves: § n: «It didn't do anything for my hands.»
+1819  § n: «Get off him!»
+  == m1:
+1828 
+  == potion: if(!cb) § «You hold out the bottle.» § n: «Does it wear off?» «What does it do?» «No. It's permanent» «It's a new face. It's permanent» § n: «I never had one that was mine.»
+1833  § n: «It doesn't come off.» if(cb) § n: «I'm sorry. I won't need to come here anymore.» if(!cb&&S.rump===2) § n: «I left my name with that little fella at the bar. I'd like to have it back now.» «I left my name with that little fella over there. I'd like to have it back now.»
+1835 
+  == thanks: if(!here) § n: «I remember.» § n: «. That's me. I'm » § n: «I laid track. Seven of us went in the ground out past that gate, and nobody wrote down our names.» § n: «I came back up without a face, so I took one. Then I took some more. I'm sorry for every one of them.»
+1836  § n: «You gave me mine back. Thank you.» «You're welcome, » CAP «He shook my hand. His was warm.»
+1838 
+  == told: § «"Oscar Laboux. He's the rougarou."» § p: «Thank you.» § p: «Did he tell you how long you had to wait?» § «A year and a day.» § p: «It's been about an hour.»
+1840  § p: «Count for me.» § «One. Two. Three. Four. Five. Six. Seven. Eight. Nine. Ten. Eleven. Twelve.» § «One.» § p: «There you are.»
+1843  «Abel saw you digging by the graveyard.» «...That was my dog. Beau. Fourteen years old.» «I don't own a shovel. I wasn't going to leave him lying out there.»
+1844  «What bit you?» «Who told you it was a bite?» «It was Mrs. Pell's cat. I say it was the razor. Nobody wants a shave from a man who lost to a cat.»
+1845  «You ever hear of a rougarou?» «That's an old story to scare kids into church. Hold still, please.» «My maw-maw used to say it. Break Lent seven years running and you turn.» «Well, I gave up on Lent a while back. Only thing I ever turned was forty.»
+1846  «What do you do at night?» «Sweep. Eat beans. Read the same four books. I might be the dullest man you ever paid.»
+1849  if(!S.hc&&!S.sit1) § osc: «Just a trim? You've got nice thick hair. Tip your chin down for me.» else § osc: «Back again? There's not much left to cut.»
+1850  if(done||!L.length) «That'll do. Looks good.» § osc: pick «Mm-hm.» «Go ahead.» «Hold still. What else?» «I'm listening.» «Something on your mind?»
+1853  § osc: «Anytime.» «There you go. You look like a new man. No charge. It's just nice to have the company.» CAP «It's getting late. At least the room's paid for.»
+1855  if(S.ros===1) § osc: pick «Eight hours. I slept eight hours!» «I counted to a hundred last night. Just because I could.» «Food tastes like food again. You want some beans?» § osc: «A year and a day. I've got it marked on the wall.» «Remember what I said. Don't tell nobody.»
+1856  if(!S.rul) § osc: «Morning. Excuse me. I didn't sleep so good.»
+1857  § osc: «Morning. Don't get too close. I think I'm coming down with something.» § «You hold out the button.» «Is this yours?» § osc: «Huh. Well. Lots of fellas wear white.»
+1858  § osc: «Do me a favor. Be someplace else when it gets dark. I mean that kindly.» § osc: «I'm closing early. I'm going to go sit with Beau tonight.» § osc: «That's my dog. I buried him out in the graveyard.» CAP «What's that on the counter?»
+1859  § osc: pick «Come in, come in. Have a seat and I'll fix you right up.» «Don't mind the hair. Sit anywhere. Well. Sit there.» «Tell folks I'm open, would you? It's been slow.»
+1861  if(S.ch2) § p: «Shh. Not a word. Follow me.» CAP «He left the door open.»
+1862 
+  == L: «Go away. Please. He's watching us.» «I'm asking you nice. Walk off, right now. He can see you talking to me.» «Don't turn around. Don't look at him. He's staring right at us, so please, just leave me be.»
+1863  § p: if(S.corner===2) CAP «At the bar, a head is turning.»
+1864  § p: «Damn it. All right. Come with me. Quick, before he gets up.» CAP «The door behind him is open.»
+1865 
+  == shoot: § p: «Knew it.»
+  == c:
+1869  «Abel Finch» «Name's Abel. Got my pay today. Deal me in.» «You see that fella come in? I never heard no boots.» «My ma says I got an honest face.» «Feels like it's been night a long time.» «That was my whole pay. Damn.» «All right, all right. Keep it. I'm gone.» «You cheated me. Out of my pay.»
+1870  «Mrs. Pell» «My husband went out to see about a horse. I have time for a few hands.» «He told me not to look at it. He looked at it.» «Count the people in here, dear. Then count again later.» «I used to teach school. I can spot a liar.» «Well. He won't be needing it.» «You are a cruel little man.» «I taught school twenty years. Did you think I wouldn't see?»
+1871  Cobb «Railroad stops nine mile short of here. Nobody'll say why. Deal.» «Barber's been locked since Tuesday. Chair's still warm.» «Eleven of us walked in here. I only count four.» «Don't like how that one drinks. Glass never goes down.» «Cleaned out. Again. Hell.» «Easy. Easy now. Take the money.» «Hand on the table. No? Fine.»
+1872  «Deputy Hale» «I'm off duty. Mostly. Keep those hands where I can see them.» «Sheriff rode south to meet him. Horse came back.» «I hung a man for cheating once. Twice, if you count the rope.» «You sweat a lot for a card player.» «You're either lucky or you're dead. Haven't decided.» «...You didn't learn that look around here. Keep it.» «By the power vested in me, and so on.»
+1873  Nobody «I don't remember sitting down. Do you remember me sitting down?» «He has so many teeth. Have you counted?» «Don't let him see you looking. That's all I'll say.» «I was somebody when I came in.» «I didn't need it. You can't spend it where I am.» «Oh. You're like him, a little.» «He asked me to do this.»
+1876  Abel «Don't know you, mister. I'm only having the one.» «Barber's an odd one, but he's nice. Cut my hair for free the day we buried my brother.» «Don't go telling it. I saw Oscar out by the graveyard one night, on his knees, digging with his bare hands.»
+1877  «Mrs. Pell» «We haven't been introduced.» «My grandmother was bayou people. She'd have had a word for what's wrong with this town.» «If you ever find out who a rougarou is, you don't tell a soul. Not for a year and a day. It comes for whoever says it.» «A rougarou can't count past twelve, dear. Put thirteen of anything in front of one and he'll start over till sunup.»
+1878  Cobb «You're standing in my light.» «Barber's got his hand wrapped up. Tells everybody it was the razor.» «Razor cuts run straight. I saw that hand unwrapped. Something bit him.»
+1879  Hale «You writing a book?» «Barber locked himself in Tuesday. Man's got a right to be scared of something.» «That preacher asked for Oscar Laboux by name. In a letter. A week before he ever got to town.»
+1880  Nobody «Hello. Which one of us are you talking to?» «He asks everybody the same question. It doesn't much matter what you tell him.» «He doesn't care what Oscar is. He just needs somebody to say it out loud. Then he's allowed.»
+1883  «Emmett Rowe»
+1887 
+  == chat: if(S.nm===1) whoAre if(S.sv&&m===MP[4]) § m: pick «. I like saying it.» «I found the stone. I'm going to go scratch my name on it.» «You want a drink? I can taste it now.» «I keep touching it. It's warm.» «That little fella's still asleep over there. He's got my name.»
+1889  if(m===MP[1]&&!S.jk&&(m.known||S.ch2)) § m: «Lock your door at night.» § m: « always knocks first.» CAP «I know who that is now.» «That's the name on the poster at the hotel.»
+1890  if(S.debt&&m===MP[4]) § m: «Not in here. Too many ears.»
+1892 
+  == tellNext: § m: if(n<L-1) CAP «I don't think that's everything.» else if(n===L-1) CAP «I'll remember that.»
+1894  «Oscar Laboux» You «Oscar Laboux»
+1896  «Doctor Abrams» «Mr. Sly»
+1902  «s good. In between when it»
+1909  if(!S.doc) § p: «Come in, come in! Sit down before you fall down.» § p: «I'm Doctor Abrams. Let me get a look at you.» § p: «Well, you're tired and you're scared. So you're healthy. No charge.»
+1910  else if(!(S.cutr&&S.el>0&&S.el<3)) § p: «There you are. How's that throat?» pick «Back again? Good. I worry about you.» «Come in, come in. Are you eating?»
+1911  if(S.hp===1&&!S.pot&&!S.hd&&S.doc&&await say(p.name,'What can I do for you?',['Could you give a man a new face?','Something else'])===0) § p: «A new face? Whoever for?» § p: «I set bones and I sit up with fevers. That isn't any medicine I'd know about.» § p: «You'd want a man with fewer scruples than me.» CAP «A man with fewer scruples.»
+1913 
+  == Q: «Why don't you charge?» «Somebody ought to be decent around here. It may as well be me.» «Who bandaged Oscar?» «I did. A cat bite, he said. I'd have sat up with him, if he'd told me.» «I did. A cat bite, he said. He's sleeping again, I hear. I'm so glad.»
+1915 
+  == o: «I saw your headstone» «Thanks, Doc» § p: «What can I do for you?»
+1916  if(q[1]) § p: else § p: «A letter?» § p: «No. Now who would do a thing like that?»
+1917  if(!S.doc) § p: «Do me a kindness? Tell the fella in the corner of the saloon I need another case of the clear stuff. For the wounds.» § «He seems like a good man. That's what bothers me.» else if(!S.hyde) § p: «Any time. The door's always open.»
+1921  if(!S.el) «Could I trouble you for something?» «There's an elixir I take. The undertaker keeps it for me. I've let myself run out.» «What's it for?» «I'll go get it» if(k===0) «My nerves. I'm not myself without it.» «He's right across the street. I'd go, but I'd rather not be out there tonight.» «His hand wouldn't quit shaking.»
+1922  if(S.el===1) «Is that you? Did he have it?» «Not yet» «Please hurry.»
+1923  if(await q('Did you get it?',['Here you go','Not yet'])!==0) «Please hurry.»
+1924  «Pardon me a moment.»
+1925  «d rather you didn»
+1926 
+  == a: «Good lad.» § «He counts out $» «That was a lot more than a spoonful.»
+1931  § p: «Huh.» § p: «There was a doctor. He's across the street, under that rock.» § p: «He was kind to me once. I liked how folks looked at him for it. So I took his name, and his coat, and I learned that smile.» § p: «There's no Doctor Abrams. There's just me, being nice.»
+1932  § p: «So what now?» «I'll tell everybody» «What do you want?» if(k===0) § p: «Go ahead. Tell them the doctor's a bad man. I sat up with their kids.» § p: «Let's see which one of us they bury.» else § p: «Same as always. Nobody looking at me.» § p: «Somebody gets close, I write a letter. The tall man does the rest. And then I bring the widow some soup.»
+1933 
+  == c1:
+  == a1:
+  == a2: § p: «Now then! Let's have a look at that throat.» if(A.c) CAP «There never was a doctor.»
+1938 
+  == cellar: if(S.c1) § p: «Okay. Okay. He can't hear us down here.» § p: «Stay down here till he settles. I do.» § p: «I just keep the bottles. And leave that back wall alone.» CAP «Somebody behind the back wall is humming.»
+1939 
+  == celTalk: if(S.nm===1) whoAre § p: «I didn't hear anything. You didn't either.» «You met him, then. Did he say welcome? That's good. He doesn't always.» «I told you. Leave that wall alone.»
+1940 
+  == wallOpen: if(!S.ch2) «Every bottle has dust on it but one. Behind it, the humming stops. Then it starts again.»
+1941 
+  == c: § «Every bottle has dust on it but one.» if(!A.s('wall',1)) CAP «There's a light on back there.»
+1942 
+  == meetCut: § p: «Well now. Company.» § p: «You're the new fella. Folks call me » § p: «Welcome to Mercy.»
+1945  «s one name he won»
+1946  «What about the doctor?» «The good doctor is always busy. Leave him be.» if(!S.ev) «Get out.» «He knew that name.»
+1947  if(!S.badge) pick «Back so soon?» «Go on, now.» «You lost?» «Can I ask you something?» «Never mind» if(i===0) «You can ask. I don't know you, and I don't owe you.» «He's not going to talk to just anybody.»
+1948  if(!S.bs) «Back so soon?» «Show him the badge» «Never mind» if(i!==0) «He ran me out of town with that.» «All right, Sheriff. Ask your questions.»
+1950 
+  == L: if(S.rip&&!S.aq.rip) «Who was the man in the cabin?» if(S.vq&&!S.pot) «Let's play for that bottle» if((S.board||S.cab)&&!S.vq&&!S.pot) «What's a visage?» if(!S.aq.rou) «What's a rougarou?» if(S.slept&&S.rump<2&&!S.aq.lit) «Who's the little man in the saloon?» if(!S.aq.jud) «What about the judge?»
+1951  pick «Back so soon?» «Go on, ask me something.» «I've got nothing but time.» pick «What else?» if(!L.length) pick «Welcome to Mercy.» «Mind the stairs.»
+1952 
+  == k: «Just looking» «That's all»
+1953  if(k==='rou') «A man with a bad bite and worse luck. You could rob one blind with a sack of beans. He'd stop to count them.»
+1954  if(k==='rip') «What'd he look like?» «Red coat. Red hat. Black cane» «I've known every kind of bad there is, and I'd cross the street from him.» «He's got a nice face and nice manners. A family will set him a place at the table. Come morning there's nobody left to clear it.» «Thankfully, nobody's seen him in a good long while.» «Something the matter?» No
+1955  if(k==='lit') «Him? He does folks a favor, and then he wants something for it. They always want to know if you've guessed their name. Vain little things.»
+1956  if(k==='jud') «He's a customer.»
+1957  if(k==='vis') «A visage? That's about the most pointless thing there is.» «It hasn't got a face, so it steals one. Then it has to keep the poor fella alive, because when he goes, the face goes. What kind of a life is that?» «Now, this. One swallow of this and you've got a whole new face.» «They'd do anything for a bottle. Too bad they're no good at cards.»
+1961 
+  == slyStake: if(await q('What\'ve you got that I\'d want?',['This badge','Nothing'])!==0) «Then don't waste my evening.»
+1962  «Now you're talking. That badge, against this bottle.»
+1964  «Huh.» «I let you have that one.» «You be careful with it. This one's permanent.»
+1965  if(!S.hp) CAP «Who would want this?»
+1972  «Well. It's been a pleasure doing business with you.»
+1978 
+  == slyGame: «an ace» «an eight»
+1980  «He says» «His card» «You called»
+1982  «I draw one and tell you what it is. You tell me if I'm lying. Two out of three.» Deal
+1983  «This one's ${nmw(cl)}.»
+1987  «He's telling the truth» «He's lying» if(good) else «Well, look at you.» «Honest as the day.» «You believed me. Folks do.» «That was the truth. It happens.»
+1988  «${ok} right. That's the game.» «${bad} wrong. That's the game.»
+2006 
+  == thr: Threaten «Already tried» «Roll ${m.nerve} or better»
+2007 
+  == table: if(S.nm===1) «They all looked up at me like I had the wrong house.»
+2008  if(!S.mark) else «Back again? Deal.»
+2013  if(!S.ch2&&S.money>=100&&!S.rich) «A hundred dollars. The man at the bar has stopped drinking.»
+2014  else if(S.money<=0) «You're broke. Ten dollars slides down the bar. Nobody looks up. That's $${S.owed} you owe him.»
+2015  if(m.left<=0) «Watch them leave»
+2016  «Mrs. Pell» «Abel Finch» «Deputy Hale»
+2018 
+  == hand: «You marked this deck, so you can see both hands.»
+2022  if(m.hands>1||H1.length>2) pick «Hit me.» «One more.» «Card.» «Hit me again.» else «Hit me.»
+2023  «Hit them» «Deal it straight» Cheat «Slip them a bad card»
+2025  if(v>=12) pick if(val([...H1,c])<12) else «You lose the angle and deal it straight.»
+2027  if(val(H1)>21) pick «Son of a bitch.» «That's not right.» «You're kidding.»
+2028  «I'll stay on »
+2030  Hit Stand Raised Raise «to $${up}» Cheat «Slip yourself the card»
+2031  if(v<19&&v<val(H2)&&random()<.4) «Too rich for me. Take it.» pick «I'll see that.» «You're bluffing. Fine.» «Alright. Your funeral.»
+2033  if(t<=21&&t>bv) else «You lose the angle and take whatever is on top.»
+2035  if(b>21) «You bust. Much obliged.» pick «Again?» «You're a lucky one.» «Hm.» pick «There we go.» «Come to papa.» «Pleasure.» «Push. Nobody pays.»
+2040  «You lean in close.»
+2042  if(n===1) «Say that again. Go on.»
+2043  if(win) «${m.scare} (They leave $${l} on the table.)»
+2044  «They don't scare. Now they're watching your hands.»
+2050 
+  == mgHit: if(m.sus>=4||random()<c) pick «They looked down.» «A chair creaks.» «They felt that.» « Suspicion ${m.sus} of 4.»
+2055  «The candle's almost out.|Drag the card up. Mind the spiders.» «Drag the card up to the slot.|Don't touch anything.»
+2068  «Hold anywhere to slide the card.|Let go when the eye opens.»
+2078  «Drag the card up the throat.|Don't touch the sides.»
+2085  «Move on the heartbeat.|Tap when the ring closes. Five times.»
+2102 
+  == qArt: if(QA.q) «IM Fell English»
+2117  «Left card» «Middle card» «Right card»
+2155 
+  == DOLT: «You deal like somebody taught you wrong on purpose.» «Your hands get steadier every time you slip one past them. I can see it from here.» «Don't get greedy, honey. They only watch your hands when there's money on the table.»
+2156  «I used to read faces for a living. I quit when that fella at the bar came in.» «A man has to do something with himself when he lies. He can't help it.» «There's a fella under this floor who takes a long pull on his cigar when he's lying. He took forty dollars off me before I saw it.»
+2159  if(S.demo||S.sleight>=6||S.nch%2) «Your hands are getting steadier. Sleight is ${S.sleight} now.»
+2163 
+  == USE: «Look at the doll» «Somebody's doll. The ribbon's been pulled out of her hair.» «Look at the bear» «A teddy bear, and one little shoe. There's only the one.» «Look at her» «She was reaching for something. There's a pale mark where her ring used to be.» «Look at him» «There's a watch chain on his vest. No watch on the end of it.» «Say his name» «Look at the fire» «It's already going out. He left a boot behind.» «Try the door» «Locked. There aren't any lights on.» «Go in» «He's gone.» «Somebody's breathing in there.»
+2164  «Go in» «Locked. It was swinging a minute ago.»
+2165  «Go in» «Try the barber» if(S.ros===2) «Locked. The lamps are off. Nobody swept up.» if(S.met) «He's not here.» «Oscar Laboux. White coat. Kind face.» if(S.ch2) «Locked. Somebody inside is whispering numbers.» «Locked. Something on the other side is holding it.» «Locked. The barber's chair is still turning.»
+2166  «Go in» «Try the hotel» if(S.ch2) «Your room is upstairs.» «Nobody at the desk. He said upstairs. Stairs are on the right.» «Locked. Every light upstairs just went out.» «That's strange. When is a hotel closed?»
+2167  «Go in» «Try the door» if(S.ev>=5) «Locked. The lamp's still on in there.» «Locked. The lamp burned out.» if(S.od) «It's clean in here. It's the only clean room in town.» «Locked, and the lamp's out. The card in the window says, "Back when it's quiet."» «Locked. There's a card in the window. "The doctor is in."» «Try the gate» «The graveyard. It's chained shut.» «Hide and watch the gate» «Lay out the pennies and wait» «Read the stone» «Look in the hole» «An empty one. It's already dug, and there's no stone for it yet.» «Read the board» «Read the stone» «Talk to the cat» «Look inside» «The lamp's off. He's gone.» «The curtain's pulled.» «Go in» «Try the door» if(S.el&&!S.fin) «The undertaker's. There's a tab on the door with a lot of names on it.»
+2168  «Look in the well» «You can't see the bottom. It smells like a mouth.»
+2169  «Sit and deal» «Talk to her» «Talk to him»
+2170  «Talk to him» «Talk business» «Talk to him»
+2171  «Wake him» «He won't wake up. He just keeps murmuring.» «Look in the hole» «Straw. It goes down a long way.» «Look at the piano» «The keys are going down on their own. It's not a player piano.» Leave if(S.ch2) «The doors only swing in.»
+2172  «Give him the bottle» «Talk to » chat «Look where he was standing» «Nobody's gone. There's dried mud all over the floor.» «Look at his stool» «Still warm. There's a full glass sitting there. He never touched it.»
+2173  «Look at the poster»
+  == c: if(S.rip) § «I could fill that face in for them now.» else § «. They left the face blank.» if(!S.ps) «Talk to her» Leave «Read the ledger» § «Abel Finch. R. Pell. Cobb. O. Laboux. All in the same handwriting.» § «The last name on the page is yours. It's dated tomorrow.» «Ring the bell» «Upstairs, a chair creaks. It's him, listening.» «Nobody comes. Upstairs, something shifts its weight.» «Check the clock» «It's ticking. The hands aren't moving.»
+2174  «Go downstairs» «Go in» «Try the door» if(!S.met) else if(S.nm===1) «Locked. The lantern's still lit in there.» «Locked.»
+2175  «Go in your room» «Try the door» «Locked.» «Look at the pennies» «Look at your door» «Four scratches, deep as your finger. They start higher up than you can reach.» «Try the door» «Locked.» «Go in» «Use the key» «Try the door» if(S.key) «It's quiet in here.» «Locked. Somebody on the other side just stopped breathing.» «Locked.»
+2176  «Go out» if(S.slept&&!S.btn&&scn==='hall') «Look in the mirror» «Brush your teeth» «It doesn't show anything. It's just broken glass.» «Check the curtain» «Go to sleep» «Pick it up»
+2177  Leave «Talk to the deputy» «Look at the drawings» «He drew them himself. It's the same man on every one, and he can't get the smile right.» «Look at the hat» «A gray hat. It's a size too big for the deputy.» «Look through the boards» «He left a gap at the bottom. You can see the whole south road from here.»
+2178  Leave «Tell him» «Talk to him» «Check the bed» «The sheets are turned down for you. There's a dent in the pillow, and it's still warm.» «Look in the basin» «Water, gone pink. Three teeth at the bottom. They're all molars.»
+2179  Leave «Look in the crate» «Just straw, and a round spot where the jar was.» «Look at the shelf» «Embalming fluid. He goes through a lot of it.» «Look at the coffins» «Three more, already built. Nobody's died this week.» «Look inside» «It's not finished yet. It's about my size.» «Look at the apron» «It's still wet.» «Look at the book» «Names, and what they paid. It stops in the middle of one.» «Look at the saucer» «Milk. Somebody's been feeding him.»
+2180  Leave «Talk to the doctor» «Read the prescription» «Carbolic, twice a day. He has beautiful handwriting.» «Look at the table» «Fresh sheets. He must change them every night.»
+2181  «Go back up» «He hasn't moved.» «Talk to him» «Look at the clean bottle» «Look at the deputy» «Deputy Hale. He came down here anyway.» «Look at the doctor» «Mr. Sly's coat is three sizes too big for him.» «Take the bottle» § «The one he wouldn't stop bragging about. A whole new face.» «There's a tag on it. "New face. Permanent."» if(!S.hp) CAP «Who would want this?» «Look at the casks» «Whiskey, whiskey, whiskey. One of them is knocked in at the bottom, from the inside.»
+2182  «Look at the chair» «Talk to him» «Nobody's here. The ink's still wet.»
+2183  «Look under the cot» «The tin's gone too.» «There's a clean square in the dust. Something used to sit there.» «Look in the closet» «Try the closet» «Locked. He's still in there.» «Empty. It smells like cologne.» «Locked.» «Look at the cot» «It's still warm.» «Just his wrappings.» Leave «Back through the trees.» «Look at the board» «Offer him the bottle» «Check on him» «Go to him» «He writes, "He didn't come back."» «He writes something else. "He cries the whole time he's here."» «His whole head is wrapped up. He's watching you anyway. He's pointing at the wall.»
+2184  «Look at the marks» «Rows of twelve. Every time he gets to twelve, he starts over.» «Somebody's keeping count of something. Rows of twelve.» Leave «Sit back down» «Get a haircut» «Take the razor»
+  == c: § «A straight razor. There's a name on the handle. "E. Laboux."» § «The edge is still good.» «Talk to Oscar» «Look at the bench» «A dog bowl under the bench. It says Beau. It's clean and empty.»
+2185 
+  == findUse: if(ROU&&pl.x<19.05) «Use the razor»
+  == f: if(near) «Try the door»
+2186  if(S.chase) CAP «Locked.»
+2191 
+  == b: «#dlg button» «#btns button»
+2194  if(joy&&e.pointerId===joy.id) «#stick i»
+2209 
+  == padSay: «This app is keeping controllers out. Try opening the game in Chrome, Edge or Safari.» «Controller connected.» «No controller yet. Pair it, then press any button on it.» «Left stick walks, right stick looks, A to use, X to run, Y for your journal.» « Tap the screen once for sound.»
+2217  if(mode==='play'&&!(A.c&&A.c.state==='running')) CAP «Tap the screen once to turn the sound on.»
+2230 
+  == fsShow: «Leave full screen» «Full screen» «Leave full screen» «Full screen» «#mfs small» «Back to a normal window.» «Fill the whole display.» «This browser won't let a page do it. A laptop browser will.»
+2231 
+  == fsFlip: if(fsOn()) «It has to be a tap, a click or the F key.» if(mode==='play') CAP «Tap or click the full screen button.» «It didn't work here.»
+2235  «Start of chapter two» «The job's yours. The judge is upstairs at the hotel.»
+2236  «The barber» «You've met the judge. Go see Oscar.»
+2237  «Night at the hotel» «Thirteen pennies.» «Your room is upstairs.»
+2238  «The morning after» «Something was at your door last night.» «Something was at my door last night.»
+2239  «Wait for Oscar» «The graveyard, with the pennies and a razor.»
+2240  «Tell the judge about Oscar» «You know what he is. You can't say it.»
+2241  «The doctor's open» «Oscar's story is over. The lamp's lit across the street.»
+2242  «Down in the cellar» «Mr. Sly is behind the wall.»
+2243  «The doctor's errand» «He's out of something he needs.»
+2244  «The undertaker's» «The door's open. Something wants out.»
+2245  «The doctor's back window» «There's a light on around back.»
+2246  «A knock at the door» «You asked Mr. Sly about the doctor.»
+2247  «The label» «Go show it to the doctor.»
+2248  «Alone with Mr. Sly» «The deputy told you not to go down there.»
+2249  «The deputy's room» «You bought the key off the judge.»
+2250  «The deputy's favor» «Hide in the graveyard and see where Nobody goes.»
+2251  «Following Nobody» «Don't get too close.» «There he is.»
+2252  «The swamp» «Somebody's singing out there, off the road to the cabin.»
+2253  «The firefly» «Off to the left of the road.»
+2254  «The sheriff's badge» «The deputy says the judge has it. Go buy it.»
+2255  «Mr. Sly and the badge» «Ask him what a visage is, then play him for the bottle.»
+2256  «The bottle» «Nobody wants it, and so does the bandaged man.»
+2257  «Ask Mr. Sly about him» «The man in the cabin got away.»
+2258  «The little man» «Guess his name.»
+2259  «Who are you?» «He took your name, and nobody knows you. Don't go see the judge.»
+2260  «The dance in the swamp» «The little man's out there with your name.»
+2261  «The walk to the cabin» «Nobody has his name back, and you owe him.» «There's a light way out there.»
+2262  «Nobody's bottle» «He asked you for help, and you found something.»
+2263  «Nobody's stitches» «Back from the cabin. Go ask about his neck.»
+2264  «The last night» «Everybody's gone but you and the judge.»
+2265  «Tell him you quit» «You saved Oscar and Nobody, and Mr. Sly is dead. You know the judge's name.»
+2266  «Quit without his name» «Same thing, but you never found out what he's called.»
+2267  «Say his name» «Upstairs with the judge, and you know what he's called.»
+2270  «Skipping ahead leaves your saved game and your endings alone.»
+2275  if(S.ch2) CAP «A hundred dollars. The man at the bar is looking at me.» «A hundred dollars.»
+2279 
+  == DG: «Crooked blackjack» «You deal. Bet, raise, cheat, threaten.»
+2280  «The Sleeve» «Drag past the bars and the eyes.» «The Eye» «Slide it while nobody looks.» «The Throat» «Up the gullet, off the teeth.» «The Heartbeat» «Move on the beat, five times.» «The Candle» «The maze, in the dark, with spiders.»
+2281  «Your Sleight» «How sharp they are»
+2287 
+  == demoEnd: «#over h1» «#over p» «#over .f» Practice «Play it again» «Card games»
+2289  if(k==='blackjack') else
+  == m: Practice Practice if(run!==my) Clean «Too slow» Caught «You made it, but they noticed ${m.sus} time${m.sus>1?'s':''}.» «Nobody saw a thing.» «They looked back before you were done.» «They saw the card.»
+2293 
+  == prog: «${n} of ${NF} endings found» «New player, clear everything»
+2294  if(!wt) «Tap again to clear them all»
+2295  if(TST) CAP «Back to title»
+2296  «Left thumb walks, right thumb looks, tap Run to run. Turn your sound up.» «W A S D to walk, drag or arrows to look, E to use, Space to run, J for your journal. Sound up.»
+2302 
+  == runHud: if(sh) «#stam i»

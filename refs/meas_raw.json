@@ -1,0 +1,32 @@
+{
+ "turkish": {
+  "verts": 44210,
+  "tris": 80084,
+  "min": [
+   -79.706,
+   0.586,
+   -21.153
+  ],
+  "max": [
+   79.706,
+   185.64,
+   21.16
+  ],
+  "size": [
+   159.413,
+   185.053,
+   42.314
+  ],
+  "info": {
+   "version": 7200,
+   "gs": {
+    "UpAxis": 1,
+    "UpAxisSign": 1,
+    "FrontAxis": 2,
+    "CoordAxis": 0,
+    "UnitScaleFactor": 1.0
+   }
+  },
+  "nparts": 13
+ }
+}

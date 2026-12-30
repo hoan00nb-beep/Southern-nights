@@ -1,0 +1,17 @@
+LOG Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED
+LOG [.WebGL-0x1a400377000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x1a400377000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x1a400377000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x1a400377000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+opt Yes 0 ["Yes"]
+[1,"{\"money\":100,\"sleight\":1,\"social\":5,\"owed\":0,\"met\":0,\"hc\":0,\"clue\":{},\"q\":{},\"door\":0,\"cv\":1,\"doc\":0,\"cutr\":0,\"stone\":0,\"tip\":0,\"hyde\":0,\"paid\":0,\"cel\":0,\"c1\":0,\"dq\":{},\"pen\":0,\"br\":0,\"cu\":0,\"slept\":0,\"rump\":0,\"debt\":0,\"board\":0,\"cab\":0,\"conf\":0,\"nameK\":0,\"jn\":0}"]
+opt What's a rug 0 ["What's a rugaroo?","What did he do?","What do you want from me?"]
+opt What did 0 ["What did he do?","What do you want from me?"]
+opt What do you want 0 ["What do you want from me?"]
+opt Abel 1 ["Somebody asked for you by name.","Abel saw you digging by the graveyard.","Count those combs for me.","What bit you?"]
+opt Somebody 0 ["Somebody asked for you by name.","Count those combs for me.","What bit you?","What if I tell him your name?"]
+opt That'll 4 ["Count those combs for me.","What bit you?","What if I tell him your name?","How long have you had this shop?","That'll do. Looks good."]
+opt He's just 0 ["He's just a man","He's the rugaroo","I need more time"]
+[1,1,1,"play","town"]
+opt He's the 1 ["He's just a man","He's the rugaroo","I need more time"]
+You said the name.

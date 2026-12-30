@@ -1,0 +1,39 @@
+LOG Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED
+no badge
+   goal: That little man in the saloon keeps mumbling in his sleep.
+    ['Mr. Sly', 'Back so soon?', ['Can I ask you something?', 'Never mind']]
+    ['Mr. Sly', "You can ask. I don't know you, and I don't owe you.", None]
+He's not going to talk to just anybody.
+badge
+   goal: I wonder what he'd do if he saw this badge.
+    ['Mr. Sly', 'Back so soon?', ['Show him the badge', 'Never mind']]
+    ['Mr. Sly', 'He ran me out of town with that.', None]
+    ['Mr. Sly', 'All right, Sheriff. Ask your questions.', None]
+    ['Mr. Sly', 'Mm-hm?', ["What's a visage?", "What's a rougarou?", "Who's the little man in the saloon?", 'What about the judge?', "That's all"]]
+    ['Mr. Sly', "A visage? That's about the most pointless thing there is.", None]
+    ['Mr. Sly', "It hasn't got a face, so it steals one. A month later that one's falling off, and it has to go steal another. Where does that get you?", None]
+    ['Mr. Sly', "Now, this. One swallow of this and you've got a whole new face.", None]
+    ['Mr. Sly', "They'd do anything for a bottle. Too bad they're no good at cards.", None]
+    ['Mr. Sly', 'Mm-hm?', ["Let's play for that bottle", "What's a rougarou?", "Who's the little man in the saloon?", 'What about the judge?', "That's all"]]
+    ['Mr. Sly', "He's a customer.", None]
+    ['Mr. Sly', 'What else?', ["Let's play for that bottle", "What's a rougarou?", "Who's the little man in the saloon?", "That's all"]]
+    ['Mr. Sly', "What've you got that I'd want?", ['This badge', 'Nothing']]
+    ['Mr. Sly', "Now you're talking. That badge, against this bottle.", None]
+      I draw one and tell you what it is. You tell me if I'm lying. Two out of three. Deal
+      1 of 3. This one's a jack. He's lying
+      2 of 3. This one's an ace. He's telling the truth
+      3 of 3. This one's a seven. He's telling the truth
+    Well. It's been a pleasure doing business with you.
+['Game over', "Shot dead. There's a new sheriff in town.", '0 of 13 ways this can go, found so far, plus a secret one', 'Sit back down with him']
+back ['cel', 1, 1, 1, 0, -8.6, 0, 1]
+    ['Mr. Sly', 'Back so soon?', ["Let's play for that bottle", "What's a rougarou?", "Who's the little man in the saloon?", 'What about the judge?', 'Just looking']]
+    ['Mr. Sly', "What've you got that I'd want?", ['This badge', 'Nothing']]
+    ['Mr. Sly', "Now you're talking. That badge, against this bottle.", None]
+      I draw one and tell you what it is. You tell me if I'm lying. Two out of three. Deal
+      1 of 3. This one's a nine. He's telling the truth
+      2 of 3. This one's a king. He's telling the truth
+      3 of 3. This one's an ace. He's lying
+    ['Mr. Sly', 'Huh.', None]
+    ['Mr. Sly', 'I let you have that one.', None]
+    ['Mr. Sly', "You be careful with it. This one's permanent.", None]
+won [1, 1, 'play', 'Who would want this?']

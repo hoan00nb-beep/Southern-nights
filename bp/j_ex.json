@@ -1,0 +1,500 @@
+{
+ "abel": {
+  "id": "abel",
+  "name": "Abel Finch",
+  "face": "#cf9c78",
+  "joints": {
+   "hip": 36.23,
+   "shoulders": 16.3,
+   "head": 13.7,
+   "sleeve": 4.25
+  },
+  "paint": {
+   "coat": "#9e8c6b",
+   "pants": "#33405c",
+   "shirt": "#998c73",
+   "hatc": "#8f6e42",
+   "mourn": "#0f0d0d"
+  },
+  "wear": [
+   [
+    "susp",
+    "#4d2e1a"
+   ],
+   [
+    "kerch",
+    "#2e4d80"
+   ]
+  ],
+  "hat": "stet",
+  "fat": 0
+ },
+ "pell": {
+  "id": "pell",
+  "name": "Mrs. Pell",
+  "face": "#d8b29a",
+  "joints": {
+   "hip": 30.47,
+   "shoulders": 15.24,
+   "head": 13.16,
+   "sleeve": 4.44
+  },
+  "paint": {
+   "coat": "#26212e",
+   "pants": "#241f2b",
+   "shirt": "#26212e",
+   "dress": "#241f2b",
+   "hatc": "#3d384d"
+  },
+  "wear": [
+   [
+    "shawl",
+    "#66616b"
+   ],
+   [
+    "lace",
+    "#dbd6c7"
+   ],
+   [
+    "brooch",
+    "#801417"
+   ]
+  ],
+  "hat": "bonn",
+  "fat": 1
+ },
+ "cobb": {
+  "id": "cobb",
+  "name": "Cobb",
+  "face": "#9c6a4c",
+  "joints": {
+   "hip": 31.49,
+   "shoulders": 17.95,
+   "head": 13.37,
+   "sleeve": 5.08
+  },
+  "paint": {
+   "coat": "#802921",
+   "pants": "#334561",
+   "shirt": "#998c73",
+   "hatc": "#6b758f"
+  },
+  "wear": [
+   [
+    "bib",
+    "#334561"
+   ],
+   [
+    "kerch",
+    "#ccbd99"
+   ]
+  ],
+  "hat": "cap",
+  "fat": 1
+ },
+ "hale": {
+  "id": "hale",
+  "name": "Deputy Hale",
+  "face": "#c08c6a",
+  "joints": {
+   "hip": 36.57,
+   "shoulders": 19.01,
+   "head": 13.83,
+   "sleeve": 4.76
+  },
+  "paint": {
+   "coat": "#3d3026",
+   "slv": "#6b788c",
+   "pants": "#2e2926",
+   "shirt": "#6b788c",
+   "hatc": "#2b241f"
+  },
+  "wear": [
+   [
+    "belt",
+    "#4d2b17"
+   ],
+   [
+    "holst",
+    "#422614"
+   ],
+   [
+    "kerch",
+    "#731a17"
+   ]
+  ],
+  "hat": "stet",
+  "fat": 0
+ },
+ "nobody": {
+  "id": "nobody",
+  "name": "Nobody",
+  "face": "#d6cfc0",
+  "joints": {
+   "hip": 37.24,
+   "shoulders": 15.27,
+   "head": 13.96,
+   "sleeve": 4.07
+  },
+  "paint": {
+   "coat": "#787369",
+   "pants": "#666159",
+   "shirt": "#787369",
+   "shoes": "#6b4526"
+  },
+  "wear": [
+   [
+    "stand",
+    "#8c877a"
+   ]
+  ],
+  "hat": null,
+  "fat": 0
+ },
+ "corner": {
+  "id": "corner",
+  "name": "Man in the corner",
+  "face": "#a88a72",
+  "joints": {
+   "hip": 31.83,
+   "shoulders": 14.32,
+   "head": 13.29,
+   "sleeve": 3.73
+  },
+  "paint": {
+   "coat": "#403326",
+   "pants": "#332924",
+   "shirt": "#998c73",
+   "hatc": "#33261c"
+  },
+  "wear": [
+   [
+    "hicol",
+    "#403326"
+   ],
+   [
+    "scarf",
+    "#575c4d"
+   ],
+   [
+    "keys",
+    "#bf9e5c"
+   ]
+  ],
+  "hat": "slouch",
+  "fat": 0
+ },
+ "dolores": {
+  "id": "dolores",
+  "name": "Dolores Vane",
+  "face": "#c99a7c",
+  "joints": {
+   "hip": 35.55,
+   "shoulders": 15.29,
+   "head": 13.7,
+   "sleeve": 4.17
+  },
+  "paint": {
+   "coat": "#751217",
+   "pants": "#4d0f14",
+   "shirt": "#4d0a0f",
+   "dress": "#660f14",
+   "glove": "#171214",
+   "bun": "#471a0f"
+  },
+  "wear": [
+   [
+    "choke",
+    "#171214"
+   ],
+   [
+    "pearls",
+    "#f2ebd6"
+   ],
+   [
+    "feath",
+    "#1a141a"
+   ]
+  ],
+  "hat": null,
+  "fat": 0
+ },
+ "tully": {
+  "id": "tully",
+  "name": "Tully Crane",
+  "face": "#b98a68",
+  "joints": {
+   "hip": 37.92,
+   "shoulders": 16.31,
+   "head": 13.94,
+   "sleeve": 4.25
+  },
+  "paint": {
+   "coat": "#4d5c33",
+   "slv": "#d6ccb3",
+   "pants": "#42382e",
+   "shirt": "#d6ccb3",
+   "hatc": "#3d332b",
+   "garter": "#991f1a"
+  },
+  "wear": [
+   [
+    "bowt",
+    "#9e1f1a"
+   ],
+   [
+    "chain",
+    "#f2bd52"
+   ]
+  ],
+  "hat": "bowl",
+  "fat": 0
+ },
+ "hezekiah": {
+  "id": "hezekiah",
+  "name": "Little man",
+  "face": "#a08c6e",
+  "joints": {
+   "hip": 24.38,
+   "shoulders": 13.65,
+   "head": 13.5,
+   "sleeve": 3.17
+  },
+  "paint": {
+   "coat": "#5c4517",
+   "pants": "#2b3021",
+   "shirt": "#421714",
+   "hatc": "#261a16"
+  },
+  "wear": [],
+  "hat": "slouch",
+  "fat": 0
+ },
+ "oscar": {
+  "id": "oscar",
+  "name": "Oscar Laboux",
+  "face": "#d9ac8c",
+  "joints": {
+   "hip": 31.15,
+   "shoulders": 16.51,
+   "head": 13.34,
+   "sleeve": 4.71
+  },
+  "paint": {
+   "coat": "#d1d1c4",
+   "pants": "#383333",
+   "shirt": "#b8b8ad"
+  },
+  "wear": [
+   [
+    "bowt",
+    "#1f1c21"
+   ],
+   [
+    "towel",
+    "#f2f0e0"
+   ],
+   [
+    "comb",
+    "#140f0f"
+   ]
+  ],
+  "hat": null,
+  "fat": 1
+ },
+ "desk": {
+  "id": "desk",
+  "name": "Receptionist",
+  "face": "#d3ab90",
+  "joints": {
+   "hip": 34.87,
+   "shoulders": 15,
+   "head": 13.57,
+   "sleeve": 4.54
+  },
+  "paint": {
+   "coat": "#334745",
+   "pants": "#24292b",
+   "shirt": "#334745",
+   "dress": "#263633",
+   "cuff": "#e0dbc7",
+   "bun": "#5c5247"
+  },
+  "wear": [
+   [
+    "lace",
+    "#e0dbc7"
+   ],
+   [
+    "keys",
+    "#f2bd52"
+   ],
+   [
+    "pencil",
+    "#e6a633"
+   ]
+  ],
+  "hat": null,
+  "fat": 0
+ },
+ "doctor": {
+  "id": "doctor",
+  "name": "Doctor Abrams",
+  "face": "#d9b596",
+  "joints": {
+   "hip": 32.17,
+   "shoulders": 12.93,
+   "head": 13.21,
+   "sleeve": 3.94
+  },
+  "paint": {
+   "coat": "#8c8c80",
+   "pants": "#332e2b",
+   "shirt": "#6b5742"
+  },
+  "wear": [
+   [
+    "steth",
+    "#1f1c1f"
+   ]
+  ],
+  "hat": null,
+  "fat": 0
+ },
+ "sly": {
+  "id": "sly",
+  "name": "Mr. Sly",
+  "face": "#c79a76",
+  "joints": {
+   "hip": 40.29,
+   "shoulders": 22.67,
+   "head": 15.52,
+   "sleeve": 6.3
+  },
+  "paint": {
+   "coat": "#4d162b",
+   "pants": "#332e2b",
+   "shirt": "#b88029",
+   "hatc": "#dbc28c"
+  },
+  "wear": [
+   [
+    "kerch",
+    "#dbcca8"
+   ],
+   [
+    "chain",
+    "#f2bd52"
+   ],
+   [
+    "cigar",
+    "#4d2b17"
+   ]
+  ],
+  "hat": "hat",
+  "fat": 0
+ },
+ "undertaker": {
+  "id": "undertaker",
+  "name": "The undertaker",
+  "face": "#a79a86",
+  "joints": {
+   "hip": 35.21,
+   "shoulders": 20.42,
+   "head": 13.96,
+   "sleeve": 5.59
+  },
+  "paint": {
+   "coat": "#857d6b",
+   "slv": "#857d6b",
+   "pants": "#292421",
+   "shirt": "#857d6b",
+   "glove": "#261a14",
+   "garter": "#33140f"
+  },
+  "wear": [
+   [
+    "rapron",
+    "#4d3324"
+   ],
+   [
+    "mask",
+    "#8f856e"
+   ],
+   [
+    "cap",
+    "#99917d"
+   ]
+  ],
+  "hat": null,
+  "fat": 1
+ },
+ "cabin": {
+  "id": "cabin",
+  "name": "Man in the cabin",
+  "face": "#cdb9a8",
+  "joints": {
+   "hip": 33.86,
+   "shoulders": 16.93,
+   "head": 13.53,
+   "sleeve": 4.41
+  },
+  "paint": {
+   "coat": "#5c5447",
+   "pants": "#383029",
+   "shirt": "#998f7a"
+  },
+  "wear": [],
+  "hat": null,
+  "fat": 0
+ },
+ "emmett": {
+  "id": "emmett",
+  "name": "Nobody",
+  "face": "#c08a62",
+  "joints": {
+   "hip": 34.54,
+   "shoulders": 17.27,
+   "head": 13.8,
+   "sleeve": 4.5
+  },
+  "paint": {
+   "coat": "#704d33",
+   "pants": "#404557",
+   "shirt": "#b8a88a"
+  },
+  "wear": [
+   [
+    "susp",
+    "#3d261a"
+   ],
+   [
+    "kerch",
+    "#853324"
+   ]
+  ],
+  "hat": null,
+  "fat": 0
+ },
+ "judge": {
+  "id": "judge",
+  "name": "The judge",
+  "face": "#e4dfd5",
+  "joints": {
+   "hip": 48.08,
+   "shoulders": 29.88,
+   "head": 20.86,
+   "sleeve": 6.26
+  },
+  "paint": {
+   "coat": "#161113",
+   "pants": "#120e0f",
+   "shirt": "#292124",
+   "hatc": "#332a24",
+   "shoes": "#151110"
+  },
+  "wear": [],
+  "hat": "parson",
+  "fat": 0
+ }
+}

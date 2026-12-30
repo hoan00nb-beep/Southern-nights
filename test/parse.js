@@ -1,0 +1,1 @@
+const h=require('fs').readFileSync(process.argv[2]||'/home/claude/game/index.html','utf8');let k=0;for(const x of h.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)){try{new Function('return async()=>{'+x[1]+'}');k++}catch(e){console.log('ERR',e.message)}}console.log('scripts ok',k)

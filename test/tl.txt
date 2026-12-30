@@ -1,0 +1,65 @@
+===== A
+C goal I could watch that gate from the graveyard.
+C gate town 
+C   (me): Nobody hasn't come out yet. I ought to hide somewhere I can see this gate.
+C near Hide and watch the gate
+C cap Out the gate. I can follow him if I keep back. tl 1 play goal He went south, out the gate.
+C out play true 12.786999999999987
+C done 1 He went inside.
+C near Go in
+C   Nobody: Just a little more. You have to stay with me.
+C   Nobody: What are you doing here?  -> What are you doing?
+C   Nobody: He's sick. He's just sick. I bring him water, that's all.
+C   Nobody: You followed me.
+C   Nobody: You tell anybody about this, and I won't need his face anymore.
+C   Nobody: I'll need yours.
+C cap Who is that on the cot? tl 2 cab 0
+C near null What's all that string for?
+C nobody back true -7.45 -1.6 stand
+C   Nobody: You didn't tell anybody, did you?  -> No
+sheets 6
+===== B
+C cut
+C   Nobody: You followed me.
+C over Gone. Something in Mercy is wearing your face. Follow him again
+C out play true 13.677999999999981 0
+sheets 3
+===== N
+C hid 1 Nobody's not in his spot.
+C Look where he was standing
+C Go in There's a light on out there.
+C   Nobody: You again.
+C   Nobody: I told you what I'd do.
+C   Nobody: What's that in your pocket?
+C   Nobody: Is that what I think it is?
+C   Man in the cabin: Mmmh! Mmmmmh!
+C   Nobody: No. Get back. Sit down.
+C   Nobody: Don't look at him. Look at me. Please.
+C   (me): You can't make out a word he's saying. They both want it.  -> Give it to Nobody
+C   Nobody: Does it wear off?  -> No. It's permanent
+C   Nobody: I never had one that was mine.
+C   Nobody: It doesn't come off.
+C   Nobody: I'm sorry. I won't need to come here anymore.
+C   Nobody: I left my name with that little fella at the bar. I'd like to have it back now.
+C play cab sv 1 pot 2 rip 0 nc 0
+C null
+C nob 1 -7.45 -1.6
+sheets 4
+===== J
+C hid 1 Nobody's not in his spot.
+C Look where he was standing
+C Go in There's a light on out there.
+C   Nobody: You again.
+C   Nobody: I told you what I'd do.
+C   Nobody: What's that in your pocket?
+C   Nobody: Is that what I think it is?
+C   Man in the cabin: Mmmh! Mmmmmh!
+C   Nobody: No. Get back. Sit down.
+C   Nobody: Don't look at him. Look at me. Please.
+C   (me): You can't make out a word he's saying. They both want it.  -> Give it to the bandaged man
+C   Nobody: What did you do?
+C   Man in the cabin: No good deed goes unpunished, my friend.
+C play out sv 0 pot 2 rip 1 nc 0
+C null
+C nob 0 -7.45 -1.6
+sheets 7

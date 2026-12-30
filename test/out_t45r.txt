@@ -1,0 +1,10 @@
+LOG Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED
+[1, "He said he'd send for me."]
+Talk to him
+    ['The judge', "That's everybody.", None]
+    ['The judge', 'I wanted to thank you for your service.', None]
+    ['The judge', 'You never once asked me what the names were for.', None]
+    ['The judge', "There's only one left in the ledger.", ['What happens now?', 'Say his name']]
+['The end', 'He thanked you for your service.', '1 of 13 ways this can go, found so far', 'Play the last night again']
+['town', 'play', 1, "He said he'd send for me."]
+new [0, 0]

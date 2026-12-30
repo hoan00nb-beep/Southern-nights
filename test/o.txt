@@ -1,0 +1,21 @@
+LOG Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED
+LOG [.WebGL-0x7c40037c800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x7c40037c800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x7c40037c800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x7c40037c800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+blackjack ["cards","sal",100,2,3,false,"Name's Abel. Got my pay today."]
+menu False
+queen ["cards","sal",100,2,3,false,"New hands. I can tell. Find th"]
+menu False
+read ["cards","sal",100,2,3,false,"I draw a card and tell you wha"]
+menu False
+sleeve ["Clean","Nobody saw a thing.",false]
+Caught
+stare ["Clean","Nobody saw a thing.",false]
+Caught
+throat ["Clean","Nobody saw a thing.",false]
+Caught
+pulse ["Clean","Nobody saw a thing.",false]
+Caught
+dark ["Clean","Nobody saw a thing.",false]
+Caught

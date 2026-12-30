@@ -1,0 +1,475 @@
+474 53686
+12 219 1 IM Fell English
+209 643 2 bold ${sub?h*.44:h*.55}px Georgia,serif
+211 438 1 bold ${h*.29}px Georgia,serif
+212 297 7 The Swallow
+217 568 1 px Georgia,serif
+221 821 5 Rode south
+366 306 1 The judge
+374 295 1 Dolores Vane
+375 268 1 Tully Crane
+376 244 1 Man in the corner
+377 238 1 Little man
+393 148 1 Dolores Vane
+394 155 1 Tully Crane
+395 144 1 Man in the corner
+396 146 1 Abel Finch
+397 142 1 Mrs. Pell
+399 152 1 Deputy Hale
+401 165 1 Oscar Laboux
+403 146 1 Doctor Abrams
+404 128 1 Mr. Sly
+405 294 2 Little man
+408 96 1 s talking at a card table, and the beat of whoever
+496 192 1 Man in the cabin
+498 294 1 Crimson Jack
+537 245 3 "Thomas Finch. Aged 19." The dirt's still soft.
+538 215 3 "Prudence Hobbs. 1851 to 1869."
+539 286 3 It's a board, not a stone. "Beau. Good dog." Someb
+610 245 1 bold ${z}px Georgia,serif
+651 480 6 That's my face
+653 60 1 s room. He hasn
+804 41 1 s boarded, door
+834 75 1 s door, and what
+892 425 1 the rougarou
+946 79 1 s muffled until you
+955 957 25 You ran for the road. He was already there.
+970 620 3 ve never/i.test(t)?
+975 116 5 The judge
+976 207 4 #dlg h2
+977 339 2 The judge
+978 224 2 #dlg p
+1000 129 2 Natural 1. You leaned on the wrong one.
+1001 942 10 The end
+1006 755 2 Left thumb walks. Right thumb looks.
+1009 155 1 Somebody is walking in. Left his horse.
+1011 84 1 s got your name, and he
+1012 245 4 "...got me a brand new name today..."
+1026 298 3 You heard that? How much of that did you hear?
+1028 470 2 Well, since you know my name, I've got no use for 
+1030 768 1 But here's a name you don't wanna know.
+1038 289 2 Is that a firefly?
+1052 101 1 What happened here?
+1053 140 1 Somebody's doll. The ribbon's been pulled out of h
+1054 130 1 One little shoe. There's only the one.
+1055 182 1 She was reaching for something. There's a pale mar
+1056 172 1 There's a watch chain on his vest, and no watch on
+1057 378 5 Somebody just dumped them out here.
+1058 218 2 That man in the bandages killed this whole family.
+1060 422 2 I've seen what's missing. It's in his tin.
+1062 320 1 A pocket watch. A wedding ring. A red ribbon. One 
+1063 704 6 They're from the clearing.
+1072 323 4 Man in the cabin
+1073 836 6 s got it, and Nobody knows what that means */const
+1089 178 1 No good deed goes unpunished, my friend.
+1095 444 2 He left me out here with them.
+1098 283 1 There's only the one now.
+1105 102 1 The light's the other way.
+1107 145 1 Is somebody singing?
+1110 66 1 re looking, unless you
+1164 587 4 Nobody hasn't come out yet. I ought to hide somewh
+1176 269 4 Come here.
+1177 345 1 No.
+1178 269 1 There you are.
+1182 282 1 Excuse me.
+1183 521 1 An empty chair, a deck of cards, and twenty dollar
+1186 763 5 They're all crossed out.
+1189 253 1 Nobody's face again.
+1191 823 3 There's nothing there. Somebody took it.
+1196 23 1 The visage
+1198 546 3 I need something to replace them. The faces. They 
+1199 276 1 You had it. You had it, and you gave it to him.
+1200 278 5 Did you find anything?
+1203 736 5 Stitches. All the way around.
+1209 173 2 That one was wearing out anyway.
+1211 338 1 You better run.
+1217 178 1 I need to get out of this town.
+1221 74 1 s far off, no faster than you once he
+1228 301 1 Step aside.
+1240 646 1 That's one.
+1249 29 1 Malachi Stroud
+1252 34 1 Hezekiah Nettlebone
+1253 214 4 "...round and round it goes. In goes the straw..."
+1255 199 1 He's murmuring something.
+1256 259 1 He's murmuring something.
+1258 192 10 Corky Threadgill
+1260 150 2 Who said you could wake me up?
+1261 219 3 Want to play? Guess my name. You get three.
+1262 360 7  (you heard it)
+1265 455 1 Then I'll have yours.
+1266 532 1 Oh, that's a good one. It fits me just right.
+1268 515 2 Who are you?
+1270 407 2 Who are you?
+1271 261 1 Who are you?
+1273 291 2 You gave it to the little fella in the hat.
+1285 266 2 You want a name? I've got a better one than mine.
+1307 908 2 I remember.
+1308 183 2 And you let him walk right out of that cabin. So y
+1309 620 5 I had your job once. He couldn't find me as long a
+1339 152 3 You're on the wrong side of that bar, friend. Sinc
+1340 59 1 Much obliged.
+1341 228 1 No?
+1342 359 1 Then what use are you?
+1367 294 4 Hrm.
+1368 797 4 A hundred dollars. All of it other people's.
+1369 404 2 s locked himself in upstairs */if(S.corner||S.door
+1371 158 1 s on your mind. A thought that points somewhere, n
+1372 92 1 Those pennies held him at my door all night. They'
+1373 561 6 Nothing else down here for me.
+1374 643 12 There's a fire on the far side of that water.
+1375 114 1 This key goes to the room across from mine.
+1376 210 2 I wonder what he'd do if he saw this badge.
+1377 600 9 Nobody's waiting on this.
+1378 154 3 Who would want this?
+1379 701 11 I could ask Mr. Sly about the doctor.
+1380 310 4 He went south, out the gate.
+1381 1397 22 Nobody was always scratching at his neck.
+1382 991 18 It's coming from that window.
+1383 339 5 Nobody keeps scratching at his neck.
+1385 985 12 The judge's job
+1386 176 2 The doctor and Mr. Sly
+1387 209 2 There's a light on at the doctor's, across from th
+1388 424 4 The doctor gets his bottles from somewhere. The do
+1389 150 2 Mr. Sly sends the doctor his bottles. Go tell the 
+1390 286 4 The doctor needs his elixir. The undertaker keeps 
+1391 197 3 There's a light around back of the doctor's. Look 
+1392 972 16 The doctor put on Mr. Sly's hat. Go down in the ce
+1393 585 8 The locked room
+1394 722 11 A deputy's hiding in that room. He can tell when I
+1395 188 3 The deputy won't say any more until the counting s
+1396 201 3 The man in the cabin
+1397 906 14 I gave the bottle away. Nobody's still waiting on 
+1398 188 2 I owe Nobody a favor. There's a man in a cabin, so
+1399 170 2 Nobody wears other people's faces. Go ask him abou
+1400 639 8 I gave the bottle to the man in the cabin. Nobody 
+1401 189 2 A year and a day
+1402 486 7 The little man
+1403 1140 14 The man in the cabin
+1404 443 6 The judge
+1409 258 2 ${h} knows more than that. Talk to ${h==='She'?'he
+1410 232 4 The judge
+1411 245 4 Oscar Laboux
+1412 213 3 The lady at the hotel
+1413 159 3 Doctor Abrams
+1414 297 5 Mr. Sly
+1415 347 5 Deputy Hale
+1417 258 5 Hezekiah Nettlebone
+1418 196 3 The man in the cabin
+1419 236 4 Mrs. Pell
+1420 142 2 Abel Finch
+1421 130 1 The railroad man
+1422 134 2 Dolores Vane
+1423 143 2 Tully Crane
+1428 239 2 I've got my hundred dollars. The man at the bar wa
+1429 536 2 The doctor and Mr. Sly were the same man. The depu
+1431 136 3 Things to do
+1433 59 1 Don't forget
+1436 1935 1 I'm worn out. I ought to get some rest.
+1440 113 3 I ought to brush my teeth.
+1441 200 1 Huh. 13 pennies. Wonder what that's for.
+1442 310 2 Don't touch those.
+1443 218 1 I'd better step over them.
+1445 569 3 There's a button caught in the wood. The thread's 
+1448 192 3 Who are you?
+1449 501 6 You put the button on the desk.
+1450 147 4 I lock the front at dark.
+1452 274 1 "Oscar Laboux." Somebody had the stone ready.
+1459 263 1 Thirteen pennies.
+1460 255 1 You get down low behind the stones and wait.
+1463 475 5 Evening, Beau.
+1467 45 1 It's him. It's really him.
+1470 101 1 He has to count them all. I can move while he's co
+1472 356 1 I can move while he's counting. Not when he looks 
+1478 425 3 He hasn't heard you. The razor's open in your hand
+1482 226 1 Don't look at me.
+1483 545 6 Seven years I never kept Lent. My maw-maw told me 
+1484 348 6 You can't tell anybody what I was. Not for a year 
+1487 404 3 It's Oscar.
+1488 281 1 "Oscar Laboux." You didn't put that there.
+1491 207 5 The drinks are still cold. There's nobody here.
+1494 391 5 Are you?
+1495 355 1 Every light in town went out but one.
+1510 226 3 That's everybody.
+1511 197 2 What happens now?
+1516 436 1 I had it dug the day you rode in.
+1529 606 1 t done */if(S.jh>0){const h=lerp(-.55,.62,min(1,S.
+1530 257 1 Oscar Laboux
+1531 283 3 You quit?
+1537 189 2 Oscar Laboux.
+1538 87 1 I'm not Oscar.
+1540 617 2 It was nice and quiet in there.
+1545 96 1 Going somewhere?
+1546 119 1 What is this?
+1550 46 1 A funeral.
+1559 295 2 Quick! His name!
+1560 400 1 Then it won't hold him.
+1562 52 1 Him. That's who it was.
+1568 425 1 That's the only thing that'll hold him. A grave wi
+1574 164 1 Something tells me to check the bathroom curtain.
+1576 320 1 Huh. Must have been my imagination.
+1584 134 3 Something is out in the hall. It's counting.
+1593 343 1 Something was at my door last night.
+1595 187 1 You came. Shut the door.
+1596 213 5 I'm looking for a man. His name is Oscar Laboux.
+1597 460 4 You have a question.
+1598 286 3 He works at the barber shop. Get a haircut. Ask hi
+1599 69 1 s himself again, Nobody
+1601 567 4 Who told you that?
+1603 144 1 You still have all that hair.
+1604 332 5 All right
+1605 350 6 You had a good long talk. I could hear you from he
+1606 304 4 Take it. I don't sleep.
+1608 398 8 You've got dirt on your knees.
+1611 370 4 Is he.
+1612 173 3 I know. I heard it stop.
+1613 167 2 There'll be another one. There's always another on
+1616 136 1 People leave things behind.
+1617 312 3 Buy it for $
+1618 278 4 A sheriff's badge. It's still got some of the coat
+1619 134 1 Mr. Sly isn't going to like seeing this badge.
+1635 110 5 Who gave you that key?
+1636 98 4 So you work for him.
+1637 150 5 What did you do before you rode in here?
+1639 170 4 It got quiet at night. You know who it was, don't 
+1640 350 9 I was supposed to ride out with Sheriff Dunn, to m
+1641 58 1 s a man at the bar who isn
+1642 212 2 I saw what happened to that fella down at the gate
+1643 291 5 You've been out there. What'd you find?
+1644 312 4 Then what's that sitting down at the bar?
+1645 98 1 The graveyard, right by the gate. Hide in there an
+1646 288 3 I can see the south gate from up here, between the
+1647 225 4 You could hide in the graveyard, right by the gate
+1648 64 1 t got a gun. He
+1650 164 1 Deputy Hale
+1651 157 1 Stay out of that cellar.
+1652 174 3 Has he still got it up there?
+1653 195 3 You still got it on you?
+1654 166 3 Don't take another step.
+1656 340 3 That preacher asked for Oscar Laboux by name. In a
+1657 514 4 Don't do that. Don't tell me what I want to hear.
+1660 291 3 Sheriff Dunn had a badge on him. It never came bac
+1661 225 3 The sheriff ran a medicine man out of town with th
+1668 123 1 Out the gate. I can follow him if I keep back.
+1673 263 1 Too close.
+1675 119 1 He went inside.
+1677 518 1 You followed me.
+1683 110 1 Just a little more. You have to stay with me.
+1686 284 5 What are you doing here?
+1687 393 3 t scared anymore */A.drone(.3,.8);A.t(1180,3,.04,
+1688 456 1 Who is that on the cot?
+1690 629 4 You again.
+1694 299 4 Man in the cabin
+1695 185 3 You can't make out a word he's saying. They both w
+1718 371 1 Looks like the doctor's busy.
+1723 77 3 Somebody's at the door.
+1728 305 3 You've been meddling.
+1731 189 1 He dropped something.
+1732 434 4 "Abrams. One spoonful. No more than that."
+1734 214 4 What can I do for you?
+1735 532 8 Now where did you find that?
+1736 550 1 s done talking to me.
+1738 792 11 What is it? You look like you saw something.
+1749 232 2 You don't know what's good for you.
+1751 157 1 What's the judge want with you?
+1752 306 2 Well.
+1756 133 1 Deputy Hale
+1771 661 1 It's Doctor Abrams.
+1773 893 6 Deputy Hale
+1774 499 1 It was the same man.
+1797 703 9 Meow.
+1801 513 2 Meow.
+1802 356 1 "Abrams. One spoonful. No more than that."
+1804 491 5 You didn't tell anybody, did you?
+1807 285 1 It didn't do anything for my hands.
+1819 643 1 Get off him!
+1828 468 6 You hold out the bottle.
+1833 937 4 It doesn't come off.
+1835 643 4 I remember.
+1836 434 3 You gave me mine back. Thank you.
+1838 333 5 "Oscar Laboux. He's the rougarou."
+1840 389 4 Count for me.
+1843 176 3 Abel saw you digging by the graveyard.
+1844 165 3 What bit you?
+1845 263 4 You ever hear of a rougarou?
+1846 124 2 What do you do at night?
+1849 197 2 Just a trim? You've got nice thick hair. Tip your 
+1850 349 5 That'll do. Looks good.
+1853 482 3 Anytime.
+1855 341 5 Eight hours. I slept eight hours!
+1856 120 1 Morning. Excuse me. I didn't sleep so good.
+1857 280 4 Morning. Don't get too close. I think I'm coming d
+1858 527 4 Do me a favor. Be someplace else when it gets dark
+1859 224 3 Come in, come in. Have a seat and I'll fix you rig
+1861 309 2 Shh. Not a word. Follow me.
+1862 221 3 Go away. Please. He's watching us.
+1863 147 1 At the bar, a head is turning.
+1864 336 2 Damn it. All right. Come with me. Quick, before he
+1865 533 1 Knew it.
+1869 540 8 Abel Finch
+1870 666 8 Mrs. Pell
+1871 565 7 Railroad stops nine mile short of here. Nobody'll 
+1872 671 8 Deputy Hale
+1873 515 7 I don't remember sitting down. Do you remember me 
+1876 310 3 Don't know you, mister. I'm only having the one.
+1877 427 5 Mrs. Pell
+1878 232 3 You're standing in my light.
+1879 258 3 You writing a book?
+1880 287 3 Hello. Which one of us are you talking to?
+1883 23 1 Emmett Rowe
+1887 516 5 . I like saying it.
+1889 348 4 Lock your door at night.
+1890 129 1 Not in here. Too many ears.
+1892 291 2 I don't think that's everything.
+1894 349 2 Oscar Laboux
+1896 41 2 Doctor Abrams
+1902 89 1 s good. In between when it
+1909 500 3 Come in, come in! Sit down before you fall down.
+1910 209 3 There you are. How's that throat?
+1911 547 7 What can I do for you?
+1913 303 5 Why don't you charge?
+1915 291 4 I saw your headstone
+1916 321 2 A letter?
+1917 339 3 Do me a kindness? Tell the fella in the corner of 
+1921 450 7 Could I trouble you for something?
+1922 127 3 Is that you? Did he have it?
+1923 123 4 Did you get it?
+1924 98 1 Pardon me a moment.
+1925 34 1 d rather you didn
+1926 664 3 Good lad.
+1931 403 4 Huh.
+1932 433 7 So what now?
+1933 846 2 Now then! Let's have a look at that throat.
+1938 431 4 Okay. Okay. He can't hear us down here.
+1939 339 3 I didn't hear anything. You didn't either.
+1940 141 1 Every bottle has dust on it but one. Behind it, th
+1941 616 2 Every bottle has dust on it but one.
+1942 721 3 Well now. Company.
+1945 51 1 s one name he won
+1946 521 4 What about the doctor?
+1947 372 7 Back so soon?
+1948 408 5 Back so soon?
+1950 498 6 Who was the man in the cabin?
+1951 201 6 Back so soon?
+1952 221 2 Just looking
+1953 134 1 A man with a bad bite and worse luck. You could ro
+1954 577 6 What'd he look like?
+1955 164 1 Him? He does folks a favor, and then he wants some
+1956 134 1 He's a customer.
+1957 529 4 A visage? That's about the most pointless thing th
+1961 156 3 What've you got that I'd want?
+1962 72 1 Now you're talking. That badge, against this bottl
+1964 182 3 Huh.
+1965 108 1 Who would want this?
+1972 191 1 Well. It's been a pleasure doing business with you
+1978 319 2 an ace
+1980 466 3 He says
+1982 274 1 I draw one and tell you what it is. You tell me if
+1983 228 1 This one's ${nmw(cl)}.
+1987 544 6 He's telling the truth
+1988 226 2 ${ok} right. That's the game.
+2006 100 2 Already tried
+2007 240 1 They all looked up at me like I had the wrong hous
+2008 462 1 Back again? Deal.
+2013 123 1 A hundred dollars. The man at the bar has stopped 
+2014 164 1 You're broke. Ten dollars slides down the bar. Nob
+2015 180 1 Watch them leave
+2016 95 3 Mrs. Pell
+2018 219 1 You marked this deck, so you can see both hands.
+2022 169 5 Hit me.
+2023 109 3 Hit them
+2025 284 1 You lose the angle and deal it straight.
+2027 105 3 Son of a bitch.
+2028 42 1 I'll stay on 
+2030 239 2 to $${up}
+2031 258 4 Too rich for me. Take it.
+2033 279 1 You lose the angle and take whatever is on top.
+2035 232 8 You bust. Much obliged.
+2040 126 1 You lean in close.
+2042 75 1 Say that again. Go on.
+2043 168 1 ${m.scare} (They leave $${l} on the table.)
+2044 115 1 They don't scare. Now they're watching your hands.
+2050 392 4 They looked down.
+2055 144 2 The candle's almost out.|Drag the card up. Mind th
+2068 390 1 Hold anywhere to slide the card.|Let go when the e
+2078 279 1 Drag the card up the throat.|Don't touch the sides
+2085 540 1 Move on the heartbeat.|Tap when the ring closes. F
+2102 197 1 IM Fell English
+2117 312 3 Left card
+2155 241 3 You deal like somebody taught you wrong on purpose
+2156 296 3 I used to read faces for a living. I quit when tha
+2159 196 1 Your hands are getting steadier. Sleight is ${S.sl
+2163 1241 16 Look at the doll
+2164 145 2 Go in
+2165 462 8 Go in
+2166 340 6 Go in
+2167 1680 23 Go in
+2168 116 2 Look in the well
+2169 166 3 Sit and deal
+2170 179 3 Talk to him
+2171 541 7 Wake him
+2172 591 6 Give him the bottle
+2173 1142 12 Look at the poster
+2174 333 5 Go downstairs
+2175 850 14 Go in your room
+2176 526 7 Go out
+2177 564 7 Talk to the deputy
+2178 426 6 Tell him
+2179 827 14 Look in the crate
+2180 424 5 Talk to the doctor
+2181 1048 14 Go back up
+2182 176 3 Look at the chair
+2183 1066 19 Look under the cot
+2184 939 11 Look at the marks
+2185 603 2 Use the razor
+2186 176 1 Locked.
+2191 372 2 #dlg button
+2194 230 1 #stick i
+2209 427 5 This app is keeping controllers out. Try opening t
+2217 173 1 Tap the screen once to turn the sound on.
+2230 383 8 Leave full screen
+2231 369 3 It has to be a tap, a click or the F key.
+2235 84 2 Start of chapter two
+2236 102 2 The barber
+2237 120 3 Night at the hotel
+2238 131 3 The morning after
+2239 130 2 Wait for Oscar
+2240 141 2 Tell the judge about Oscar
+2241 89 2 The doctor's open
+2242 99 2 Down in the cellar
+2243 119 2 The doctor's errand
+2244 130 2 The undertaker's
+2245 144 2 The doctor's back window
+2246 143 2 A knock at the door
+2247 122 2 The label
+2248 158 2 Alone with Mr. Sly
+2249 100 2 The deputy's room
+2250 132 2 The deputy's favor
+2251 113 3 Following Nobody
+2252 140 2 The swamp
+2253 109 2 The firefly
+2254 172 2 The sheriff's badge
+2255 182 2 Mr. Sly and the badge
+2256 175 2 The bottle
+2257 169 2 Ask Mr. Sly about him
+2258 96 2 The little man
+2259 149 2 Who are you?
+2260 148 2 The dance in the swamp
+2261 181 3 The walk to the cabin
+2262 172 2 Nobody's bottle
+2263 161 2 Nobody's stitches
+2264 183 2 The last night
+2265 263 2 Tell him you quit
+2266 233 2 Quit without his name
+2267 153 2 Say his name
+2270 143 1 Skipping ahead leaves your saved game and your end
+2275 288 2 A hundred dollars. The man at the bar is looking a
+2279 86 2 Crooked blackjack
+2280 290 10 The Sleeve
+2281 103 2 Your Sleight
+2287 416 5 #over h1
+2289 460 5 Too slow
+2293 199 2 ${n} of ${NF} endings found
+2294 226 1 Tap again to clear them all
+2295 585 1 Back to title
+2296 200 2 Left thumb walks, right thumb looks, tap Run to ru
+2302 318 1 #stam i

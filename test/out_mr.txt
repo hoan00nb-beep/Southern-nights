@@ -1,0 +1,44 @@
+LOG Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED
+fits [760, 760]
+LOG Access to fetch at 'file:///home/claude/game/audio/sfx.mp3' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.
+LOG Failed to load resource: net::ERR_FAILED
+LOG Access to fetch at 'file:///home/claude/game/audio/town.mp3' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.
+LOG Failed to load resource: net::ERR_FAILED
+LOG Access to fetch at 'file:///home/claude/game/audio/night.mp3' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.
+LOG Failed to load resource: net::ERR_FAILED
+LOG Access to fetch at 'file:///home/claude/game/audio/saloon.mp3' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.
+LOG Failed to load resource: net::ERR_FAILED
+sal ['sal', 'play', 20, None]
+cash [120, 1, None, 'play']
+Talk business
+0 Start of chapter two ['town', 'play', 100, None, 0, -9] None
+LOG Access to fetch at 'file:///home/claude/game/audio/barber.mp3' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.
+LOG Failed to load resource: net::ERR_FAILED
+1 The barber ['bsh', 'play', 100, None, 0.2, 3.2] None
+LOG Access to fetch at 'file:///home/claude/game/audio/hotel.mp3' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.
+LOG Failed to load resource: net::ERR_FAILED
+2 Night at the hotel ['lob', 'play', 100, None, 0, 4.2] None
+3 The morning after ['hall', 'play', 100, None, -0.2, -1.2] Look at the pennies
+4 Wait for Oscar ['town', 'play', 100, None, 14.6, 14.8] None
+5 Tell the judge about Oscar ['room', 'play', 100, None, -2, 2.2] None
+6 The doctor's open ['town', 'play', 100, None, 0, -9] None
+LOG Access to fetch at 'file:///home/claude/game/audio/under.mp3' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.
+LOG Failed to load resource: net::ERR_FAILED
+7 Down in the cellar ['cel', 'play', 100, None, 0, 1.6] None
+8 The deputy's room ['hall', 'play', 100, None, 0.2, 1.8] None
+LOG Access to fetch at 'file:///home/claude/game/audio/woods.mp3' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.
+LOG Failed to load resource: net::ERR_FAILED
+9 The deputy's favor ['out', 'play', 100, None, 0, 0.6] None
+10 Mr. Sly and the badge ['cel', 'play', 100, None, 0, 1.6] None
+11 A face for Nobody ['sal', 'play', 100, None, 0, 4.6] None
+12 The little man ['sal', 'play', 100, None, 0, 4.6] None
+13 The walk to the cabin ['out', 'play', 100, None, 0, 0.6] None
+14 Nobody's stitches ['sal', 'play', 100, None, 0, 4.6] None
+15 The last night ['town', 'play', 100, None, 0, -9] None
+16 Say his name ['room', 'play', 100, None, -2, 2.2] None
+True
+esc menu
+title ['title', 7, 0, '{"money":7,"met":1,"cv":1,"clue":{},"q":{}}']
+cont [7, 0]
+[107, 107]
+town1 [120, 0, 'town', 'play']

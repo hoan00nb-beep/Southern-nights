@@ -1,0 +1,5 @@
+LOG Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED
+TIMEOUT rider.gape>.02 ["over","town",0]
+TIMEOUT rider.gape>.6 ["over","town",0]
+Gone. He was never thirsty.
+TIMEOUT rider.gape>.75 ["over","sal",0]

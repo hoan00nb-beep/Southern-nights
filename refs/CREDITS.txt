@@ -1,0 +1,22 @@
+Reference model credits (found 29 Dec 2026 through Sketchfab's search, matched to the files by exact vertex/face counts). Measured from only.
+- "Grandma" by francescotava (francescotavaxd) - CC Attribution - uid 256564a9003949fe96c024aa8f5fa00c - 256,422 v / 511,376 f (exact match) -> Mrs. Pell head
+- "mustache older man face" by brainRoot - CC Attribution - uid 3ef3f9e3573240f78c33a5467e5e96c4 - 598,712 f (exact) -> Tully head
+- "Rosie (Mermaid)" by Ultra (ultramarine3d) - CC Attribution - uid 40270ff461ec472eb3b412c99559f1b0 - 99,143 v / 198,669 f (exact) -> siren
+- "Saloon" by ThymKruijt (superkiller080) - CC Attribution - uid 9efccf3d3da94f9e8f4560b4820685df - 6,571 v / 12,058 f (exact) -> saloon
+- Saloon piano: THREE uploads share this mesh (2,776 f): "Saloon - Piano" by Adrian H. (addddy), CC Attribution-NonCommercial, uid f1aa479977a74a608d362679ed5ca721 (looks like the original: German part name "PianoKlappeLP", same author has a "Saloon - ..." series);
+  "Saloon-piano" by Mighty Mannan (mannanbeasal), CC Attribution, uid 9ece27efa8764a7e9baa7de0c380fe16; "saloon_-_piano" by tech.service.allwe, CC Attribution. Which page Noah downloaded from: unknown.
+- "Arthur-morgan-rigged-red-dead-redemption-2" by JK 3D (jk_3d_blender) - labelled CC Attribution - uid 1f099e37df07417083fe8db3f92ba0d1 - 62,302 f (exact). Character belongs to Rockstar; the uploader's label doesn't change that. -> Emmett/Abel measurements
+- "Cat [Murdered: Soul Suspect]" by mark2580 - labelled CC-BY-4.0 - https://sketchfab.com/models/836312def1b84e588866500a2bf79f0f (from the file itself). From a Square Enix game; same caution. -> cat
+- "Fat Turkish Man High Quality (Free Download)" by Alemi3D - CC Attribution 4.0 - https://skfb.ly/oIMQE (Noah pasted this) -> Cobb, Oscar
+- "Byrd Barber" by MarcXR0 - CC Attribution - uid 965b308c1f06415da1c4ce8c504c1b76 (file itself still arrives cut off) -> Oscar
+- "Hitman_1936_SF_101" by Grell - CC Attribution - uid 40a7cf6a9ec7431e9df000e4dcd4e3c8 (already on the Credits page) -> judge clothes
+Page for any of them: https://sketchfab.com/3d-models/<uid>
+
+Sent by Noah 29 Dec 2026 20:08-20:18, "For upgrades later". Reference only; nothing from them is in the game. Credit lines are his, word for word:
+- "1800s Card Playing Tables" (https://skfb.ly/oxwID) by Mad_Lobster_Workshop is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/). -> /home/claude/refs/cardtables (.blend 197 MB + textures) -> saloon card tables
+- "Clock" (https://skfb.ly/ovHQQ) by Tatyana Volkova is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/). -> /home/claude/refs/clock (zip arrived cut off at the end; model + colour + normal map saved, roughness map lost) -> lobby clock
+- "Low poly Pack Alcohol bottles" (https://skfb.ly/pwwBp) by DaengNu is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/). -> /home/claude/refs/bottles (zip cut off; model + colour saved, normal map lost) -> saloon bottles
+- simple-wood-planks-debris-pack.zip (no credit line given by Noah; author/licence unknown to me) -> /home/claude/refs/woodpack -> inspiration for the wood texture in 1.21 (own painted texture; no pixels from it)
+
+Sent by Noah 30 Dec 2026 10:12. His credit line, word for word:
+- "Rosie (Mermaid)" (https://skfb.ly/6T7Oo) by Ultra is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/). -> siren Version B (adapted from it)

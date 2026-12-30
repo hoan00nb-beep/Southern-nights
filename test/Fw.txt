@@ -1,0 +1,10 @@
+0.1 cap The undertaker's is right across from the doctor.
+4.0 cap The light's the other way.
+6.5 cap Is somebody singing?
+14.1 cap I need to get back to town.
+met after 511
+38.1 : She's looking at the lantern. [Give it to her/Hold on to it]
+54.2 Woman in the water: My husband was out on the water. I hung this up so he could find the dock.
+55.1 Woman in the water: Then that man in black came and took it down.
+57.2 Woman in the water: I've been calling him home ever since.
+end cut out lmp1 $200 t34

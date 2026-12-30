@@ -1,0 +1,13 @@
+LOG Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED
+LOG [.WebGL-0x2a040036c200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x2a040036c200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x2a040036c200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x2a040036c200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+wait [2.3499999999999996, -13.1, -1.7000000000000077]
+chase [4.299999999999993, -5.360000000000005, 5.804999999999988]
+gate [31.91326600000032, 12.914999999999981, 5.451165258961509] 26.063266000000237
+You led the judge his monster.
+delay 99 ['over', -9.6, 4.149999999999993]
+delay 1.5 ['cut', 12.914999999999981, 7.299999999999982]
+delay 3 ['cut', 12.914999999999981, 8.79999999999999]
+delay 4.5 ['cut', -9.6, 4.149999999999993]

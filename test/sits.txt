@@ -1,0 +1,5 @@
+[['sal','rider.hide=0;Object.assign(rider,{J:null,x:0,y:-.02,z:-3.42,yaw:PI,pose:"sit",hold:null,aR:[.85,1,.1],aL:[.85,1,.1]})','rider',1.4,2.4,1.2,.8,50],
+['sal','','PE.dol',1.4,2.0,1.1,.6,50],['sal','','PE.tul',1.4,2.0,1.1,.6,50],
+['sal','PE.cor.hide=0;Object.assign(PE.cor,{J:null,x:-7.05,z:-5.1,yaw:PI/2,pose:"sit"})','PE.cor',1.0,2.0,1.1,.6,50],['sal','resetLM()','LM',1.4,2.0,1.1,.6,50],['sal','Object.assign(MP[2],{J:null,hide:0,x:2.6,z:.52,yaw:0,pose:"sit"})','MP[2]',1.4,2.0,1.1,.6,50],
+['room','','rider',1.2,2.1,1.3,.8,55],['cel','S.wall=1;inCel()','PE.cor',1.4,1.8,1.0,.6,50],['cel','S.wall=1;kell.hide=0','kell',2.2,1.9,1.2,.6,50],
+['cab','real.hide=0','real',1.4,1.8,1.0,.6,50],['cab','setNob()','MP[4]',1.2,1.8,1.0,.6,50],['bsh','Object.assign(you,{J:null,x:0,z:-2.28,yaw:PI,pose:"sit",y:-.02,hat:null,drape:1});window.oy=osc.hide;osc.hide=1','you',1.5,2.0,1.3,.8,50]]

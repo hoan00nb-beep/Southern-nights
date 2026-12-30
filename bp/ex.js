@@ -1,0 +1,5 @@
+const hx=k=>'#'+k.map(v=>Math.round(Math.min(1,v)*255).toString(16).padStart(2,'0')).join('');
+const cols=['coat','slv','pants','shirt','dress','hatc','shoes','glove','garter','cuff','bun','mourn'];
+const out={};const rec1=(id,p)=>{const K=39.3701,h=p.h,b={id,name:p.name,face:p.f.skin,joints:{hip:+(.86*h*K).toFixed(2),shoulders:+(2*SHW(p)*p.w*h*K).toFixed(2),head:+(2*p.f.ry*p.hs*h*K).toFixed(2),sleeve:+(.112*(p.limb||1)*h*K).toFixed(2)},paint:{},wear:(p.acc||[]).map(a=>[a[0],hx(a[1])]),hat:p.hat||null,fat:p.fat||0};for(const c of cols)if(p[c])b.paint[c]=hx(p[c]);out[id]=b};
+S.ev=0;S.cutr=0;rec1('abel',MP[0]);rec1('pell',MP[1]);rec1('cobb',MP[2]);rec1('hale',MP[3]);rec1('nobody',MP[4]);rec1('corner',PE.cor);rec1('dolores',PE.dol);rec1('tully',PE.tul);rec1('hezekiah',PE.drk);rec1('oscar',osc);rec1('desk',rec);asDoc();rec1('doctor',kell);asCut();rec1('sly',kell);rec1('undertaker',UT);rec1('cabin',real);ownFace(1);rec1('emmett',MP[4]);ownFace(0);rec1('judge',rider);
+return{'ex.json':JSON.stringify(out,null,1)}

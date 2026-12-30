@@ -1,0 +1,48 @@
+C --- first visit
+C   Deputy Hale: Don't take another step.
+C   Deputy Hale: Who gave you that key?  -> The judge sold it to me
+C   Deputy Hale: He would.
+C   Deputy Hale: So you work for him.  -> I took his money
+C   Deputy Hale: Well. At least you said it.
+C   Deputy Hale: What did you do before you rode in here?  -> I cheat at cards
+C   Deputy Hale: I know. I watched you do it.
+C   Deputy Hale: I can see the south gate from up here, between the boards.
+C   Deputy Hale: That fella at the bar who calls himself Nobody, he walks out through it every few nights. He comes back before sunup, muddy to the knees.
+C   Deputy Hale: Somebody ought to follow him. I can't make myself do it.
+C !!no I'll go I'll do it|Not right now
+C   Deputy Hale: You could hide in the graveyard, right by the gate, and wait for him to come out.  -> I'll do it
+C   Deputy Hale: Stay back from him. Don't let him know you're there.
+C sct 1 goal: 
+C --- cabin
+C   (me): They're all crossed out.
+C   (me): Visage. Somebody wrote it over and over.
+C   (me): All but him. That's Nobody.
+C   (me): The string keeps going. The last one is me.
+C   (me): Nobody's face again.
+C   (me): There's nothing there. Somebody took it.
+C   (me): He writes it down for you.
+C cap Nobody's been keeping him alive.
+C --- back
+C   Deputy Hale: You came back.
+C   Deputy Hale: You've been out there. What'd you find?  -> A man with no face
+C   Deputy Hale: Then what's that sitting down at the bar?  -> A visage. It's wearing his face
+C   Deputy Hale: So that's what the walking's for. He's keeping him alive.
+C   Deputy Hale: I sat up here and watched him go, night after night, and I never said a word to anybody.
+C   Deputy Hale: It got quiet at night. You know who it was, don't you?  -> I know, and I can't tell you
+C   Deputy Hale: Good. I'd have thrown you out if you had.
+C   Deputy Hale: I was supposed to ride out with Sheriff Dunn, to meet that man.
+C   Deputy Hale: He went by himself. His horse came back without him.
+C   Deputy Hale: Then that man came walking into town all alone.
+C   Deputy Hale: I told the sheriff I was sick.  -> You were scared
+C   Deputy Hale: Yeah. I was.
+C   Deputy Hale: Sheriff Dunn had a badge on him. It never came back with the horse.
+C   Deputy Hale: That man upstairs has it. I saw it in his hand.
+C   Deputy Hale: He sells things. Go buy it off him.
+C   Deputy Hale: The sheriff ran a medicine man out of town with that badge. Fella would've known all about your visage.
+C   Deputy Hale: I never did believe he left.
+C badge 0 sct 3
+C mud after potion null null
+C --- sly
+C !!no Show him Can I ask you something?|Never mind
+C   Mr. Sly: Back so soon?  -> Can I ask you something?
+C   Mr. Sly: You can ask. I don't know you, and I don't owe you.

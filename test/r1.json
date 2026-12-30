@@ -1,0 +1,1 @@
+[["good ending", "S.sv=2;S.jn=2;S.rump=2;void go('room',-2,2.2,PI-.5);await ad(3);cut(1);void quitting()", 110], ["oscar only", "S.sv=0;S.conf=1;void go('room',-2,2.2,PI-.5);await ad(3);cut(1);void quitting()", 75], ["nobody only", "S.sv=1;S.ros=2;void go('room',-2,2.2,PI-.5);await ad(3);cut(1);void quitting()", 75]]

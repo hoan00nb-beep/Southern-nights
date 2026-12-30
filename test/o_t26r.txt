@@ -1,0 +1,17 @@
+LOG Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED
+LOG [.WebGL-0x15540036b000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x15540036b000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x15540036b000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x15540036b000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+old save [90, 0, 0, 0, [0, 3.4, -11.8]]
+doc asks ["Why don't you charge?", 'Who bandaged Oscar?', 'Thanks, Doc']
+arrow [0.75, 2.2, -1.15]
+Blank stones, cut ahead of time. One of them's turned to face the fence.
+town arrow [0, 3.4, -11.8]
+Somebody behind the back wall is humming.
+met [1, None]
+Talk to him
+You met him, then. Did he say welcome? That's good. He doesn't always.
+town arrow [11.2, 2.9, -3]
+doc again ["Why don't you charge?", 'Who bandaged Oscar?', 'Thanks, Doc']
+resumed [1, 1, 4, 1, [11.2, 2.9, -3]]

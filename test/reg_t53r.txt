@@ -1,0 +1,41 @@
+LOG Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED
+LOG [.WebGL-0x4740034c200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x4740034c200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x4740034c200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x4740034c200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+no badge
+   goal: I ought to tell the doctor his bottles are on the way.
+    ['Mr. Sly', 'Back so soon?', ['Can I ask you something?', 'Never mind']]
+    ['Mr. Sly', "You can ask. I don't know you, and I don't owe you.", None]
+He's not going to talk to just anybody.
+badge
+   goal: I wonder what he'd do if he saw this badge.
+    ['Mr. Sly', 'Back so soon?', ['Show him the badge', 'Never mind']]
+    ['Mr. Sly', 'He ran me out of town with that.', None]
+    ['Mr. Sly', 'All right, Sheriff. Ask your questions.', None]
+    ['Mr. Sly', 'Mm-hm?', ["What's a visage?", "What's a rougarou?", "Who's the little man in the saloon?", 'What about the judge?', "That's all"]]
+    ['Mr. Sly', "A visage? That's about the most pointless thing there is.", None]
+    ['Mr. Sly', "It hasn't got a face, so it steals one. Then it has to keep the poor fella alive, because when he goes, the face goes. What kind of a life is that?", None]
+    ['Mr. Sly', "Now, this. One swallow of this and you've got a whole new face.", None]
+    ['Mr. Sly', "They'd do anything for a bottle. Too bad they're no good at cards.", None]
+    ['Mr. Sly', 'Mm-hm?', ["Let's play for that bottle", "What's a rougarou?", "Who's the little man in the saloon?", 'What about the judge?', "That's all"]]
+    ['Mr. Sly', "He's a customer.", None]
+    ['Mr. Sly', 'Mm-hm?', ["Let's play for that bottle", "What's a rougarou?", "Who's the little man in the saloon?", "That's all"]]
+    ['Mr. Sly', "What've you got that I'd want?", ['This badge', 'Nothing']]
+    ['Mr. Sly', "Now you're talking. That badge, against this bottle.", None]
+      I draw one and tell you what it is. You tell me if I'm lying. Two out of three. Deal
+      This one's a five. He's telling the truth
+      This one's a seven. He's telling the truth
+    Well. It's been a pleasure doing business with you.
+['Game over', "Shot dead. There's a new sheriff in town.", '0 of 17 ways this can go, found so far, plus a secret one', 'Go back to right before that']
+back ['cel', 1, 1, 1, 0, -8.2, 0, 1]
+    ['Mr. Sly', 'Go on, ask me something.', ["Let's play for that bottle", "What's a rougarou?", "Who's the little man in the saloon?", 'What about the judge?', 'Just looking']]
+    ['Mr. Sly', "What've you got that I'd want?", ['This badge', 'Nothing']]
+    ['Mr. Sly', "Now you're talking. That badge, against this bottle.", None]
+      I draw one and tell you what it is. You tell me if I'm lying. Two out of three. Deal
+      This one's a seven. He's lying
+      This one's a three. He's telling the truth
+    ['Mr. Sly', 'Huh.', None]
+    ['Mr. Sly', 'I let you have that one.', None]
+    ['Mr. Sly', "You be careful with it. This one's permanent.", None]
+won [1, 1, 'play', 'Who would want this?']

@@ -1,0 +1,1 @@
+Q="run2={...run2,tl:2,rump:2,jn:1,debt:0,board:1,cab:1,sv:0,conf:0,hp:1,pot:2,rip:1,fam:0,ev:0,pk:0,hz:2,nm:0,tb:0};resume();await ad(1);cut(1);\$('#fade').style.opacity=1;void comeTo();void tween(400,()=>{if(S.chase&&mode==='play'){K.KeyW=1;pl.yaw=pl.x>5?atan2(-2.5,fz(pl.x-2.5)-pl.z):atan2(path(pl.z-2)-pl.x,-2)}},t=>t);"

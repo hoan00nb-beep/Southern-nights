@@ -1,0 +1,15 @@
+LOG Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED
+LOG [.WebGL-0x2e1c00369400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x2e1c00369400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x2e1c00369400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x2e1c00369400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+Look at the board
+Go to him
+Talk to him
+z 12.914999999999981 5.142075275567741
+You led the judge his monster.
+[1,1,"play","town"]
+Gone. Something in Mercy is wearing your face.
+door Try the door
+['town', 'play', 'Locked.']
+retry [0, 0, 0, 1, 'play', 'town']

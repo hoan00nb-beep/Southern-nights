@@ -1,0 +1,27 @@
+LOG Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED
+LOG [.WebGL-0x2dec00385400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x2dec00385400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x2dec00385400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+LOG [.WebGL-0x2dec00385400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+cap Maybe there's a doctor in this town. [-10.9, 2.25, 8.5]
+Go in
+Talk to the doctor
+doc [1, 0]
+Read the prescription
+Read the prescription
+Look at the coat
+sal arrow [-7.05, 1.95, -5.1]
+Talk to him
+Talk to him
+Talk to him
+door 2
+Look at the clean bottle
+cut [1, 40, 1]
+Read the letters
+Talk to him
+Talk to him
+tip 1
+Look at the stones
+hyde [1, 'There never was a doctor.']
+resumed [1, 1, 1, 4, 1, 1, [11.2, 2.9, -3]]
+Look at the chair

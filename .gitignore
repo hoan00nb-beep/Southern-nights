@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+game/index.html
+blend/out/
+*.log
+
+# kept out of the public repo: the work log and raw dumps of the dialogue doc
+refs/TONIGHT.md
+test/doc.json
+test/doc.txt
+test/doc.xml
+
+# Blender backup files
+*.blend1

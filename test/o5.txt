@@ -1,0 +1,2 @@
+   goal: I wonder what he'd do if he saw this badge.
+won [1, 1, 'play', 'Who would want this?']

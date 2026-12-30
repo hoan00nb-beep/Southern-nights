@@ -1,0 +1,25 @@
+C Offer him the bottle
+C   "" You hold out the bottle. [Give it to him|Keep it]
+C   "" He writes something. "What does it do?" [It's a new face. It's permanent]
+C   "Man in the cabin" No good deed goes unpunished, my friend.
+C cut 0 1 1
+C play out 42.5 23.0 1 0
+C steps 442 0.3 47.3 0
+C Go in
+C cab 2 1 He's gone.
+C Look in the closet
+C   "" Empty. It smells like cologne.
+C Look under the cot
+C   "" There's a clean square in the dust. Something used to sit there.
+C Look at the cot
+C   "" Just his wrappings.
+C Talk to him -9.33 1
+C   "Mr. Sly" Back so soon? [Show him the badge|Never mind]
+C   "Mr. Sly" He ran me out of town with that.
+C   "Mr. Sly" All right, Sheriff. Ask your questions.
+C   "Mr. Sly" Mm-hm? [Who was the man in the cabin?|What's a rougarou?|Who's the little man in the saloon?|What about the judge?|That's all]
+C   "Mr. Sly" What'd he look like? [Red coat. Red hat. Black cane]
+C   "Mr. Sly" That's Crimson Jack.
+C   "Mr. Sly" I've known every kind of bad there is, and I'd cross the street from him.
+C   "Mr. Sly" He's got a nice face and nice manners. A family will set him a place at the table. Come morning there's nobody left to clear it.
+C   "Mr. Sly" Thankfully, nobody's seen him in a good long while.
